@@ -1,0 +1,64 @@
+{
+  "results": [
+    {
+      "request_uuid": "fd81e22f-cd0d-4252-b234-03a6a7619ff9",
+      "answer": {
+        "action": "verify_payment",
+        "explanation": "Присутствует информация о заявленной полной оплате, следует подтвердить поступление.",
+        "source_ids": [
+          "erp-ce3723be-b7c6-44c7-90a3-13dd63d1961d",
+          "comment-3be3d662-c641-4b06-aff2-9da1a4602043"
+        ],
+        "payment_claim_id": "comment-3be3d662-c641-4b06-aff2-9da1a4602043"
+      }
+    },
+    {
+      "request_uuid": "737d335b-b807-406e-9fcb-30e2699400bc",
+      "answer": {
+        "action": "no_urgency",
+        "explanation": "Собственные средства покрыты, а долг клиента остается.",
+        "source_ids": [
+          "erp-2d802164-2bc6-4953-8b06-441845d5d458",
+          "comment-efadb3d8-6bac-4c7c-8f5a-22ef91b175df"
+        ],
+        "payment_claim_id": null
+      }
+    },
+    {
+      "request_uuid": "7b67a89d-e419-47e3-a9d8-2f46da24900d",
+      "answer": {
+        "action": "request_documents",
+        "explanation": "Документы не подтверждены, требуется запрос документации.",
+        "source_ids": [
+          "erp-805dc268-a73c-4807-9af9-34431a180fbd",
+          "comment-41d339e3-cd19-40db-9720-dff97c713d75"
+        ],
+        "payment_claim_id": null
+      }
+    },
+    {
+      "request_uuid": "5e59416f-e48f-473c-8290-1714ee84ea0a",
+      "answer": {
+        "action": "verify_payment",
+        "explanation": "Поступили сведения о заявленной полной оплате, требуется проверка поступления.",
+        "source_ids": [
+          "erp-985789fd-42fb-4bdd-b438-8eeac6f04a56",
+          "comment-1c0b63da-3b0f-4133-b211-c0d072c8ce11"
+        ],
+        "payment_claim_id": "comment-1c0b63da-3b0f-4133-b211-c0d072c8ce11"
+      }
+    },
+    {
+      "request_uuid": "c345a5db-1f80-44a0-831d-782639457dc4",
+      "answer": {
+        "action": "verify_payment",
+        "explanation": "Клиент сообщил о заявленной полной оплате, нужно проверить фактическое поступление.",
+        "source_ids": [
+          "erp-dd49aa47-1032-4575-8879-24c63bd93407",
+          "comment-c1ed7dd9-f436-425d-8017-9f6e40a8e711"
+        ],
+        "payment_claim_id": "comment-c1ed7dd9-f436-425d-8017-9f6e40a8e711"
+      }
+    }
+  ]
+}

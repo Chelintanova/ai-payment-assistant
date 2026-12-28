@@ -1,0 +1,61 @@
+{
+  "results": [
+    {
+      "request_uuid": "f2cd550d-bbfc-49d3-91af-b506d02b6bc4",
+      "answer": {
+        "action": "contact_client",
+        "explanation": "Срок оплаты наступил, необходимо связаться с клиентом.",
+        "source_ids": [
+          "erp-cc3d6b61-f5d1-4056-b5f0-5fa91c2381d2"
+        ],
+        "payment_claim_id": null
+      }
+    },
+    {
+      "request_uuid": "09317860-0cf6-47ca-b923-17712fad8606",
+      "answer": {
+        "action": "contact_client",
+        "explanation": "Задолженность не погашена, срок оплаты наступил.",
+        "source_ids": [
+          "erp-d9a1ccc2-af21-406d-aa2e-244f3b346f15"
+        ],
+        "payment_claim_id": null
+      }
+    },
+    {
+      "request_uuid": "a4498610-cb7e-437e-9906-c79b88fff167",
+      "answer": {
+        "action": "no_urgency",
+        "explanation": "Собственные средства покрыты, а долг клиента остаётся.",
+        "source_ids": [
+          "erp-968285d4-6966-4fb2-a6c4-f277820d4a05",
+          "comment-bffd25dd-d272-4ee4-a8ae-10e8c9898d65"
+        ],
+        "payment_claim_id": null
+      }
+    },
+    {
+      "request_uuid": "057aabf4-586f-4386-aa21-60ba37cea274",
+      "answer": {
+        "action": "contact_client",
+        "explanation": "Оплата просрочена, требуется связаться с контрагентом.",
+        "source_ids": [
+          "erp-85c44598-52fb-428b-b2c1-00737369b5bf"
+        ],
+        "payment_claim_id": null
+      }
+    },
+    {
+      "request_uuid": "80041f00-3bb6-4ad3-b4c1-90c576712fd8",
+      "answer": {
+        "action": "request_documents",
+        "explanation": "Документы не подтверждены, необходимо запросить оригиналы.",
+        "source_ids": [
+          "erp-43808b5c-059f-4cc1-87ad-b28d2b68d2bc",
+          "comment-3a57044b-46ad-4377-812a-2efe0529486e"
+        ],
+        "payment_claim_id": null
+      }
+    }
+  ]
+}

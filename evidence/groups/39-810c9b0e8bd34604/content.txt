@@ -1,0 +1,64 @@
+{
+  "results": [
+    {
+      "request_uuid": "654baab8-10bd-48a9-81f9-113ebe89b950",
+      "answer": {
+        "action": "request_documents",
+        "explanation": "Документы по рейсу не подтверждены, необходимо их запросить у перевозчика.",
+        "source_ids": [
+          "erp-35ea7e65-2d67-4ae0-af94-ab4c38cb0c95",
+          "comment-2c1841a2-f28b-4742-b0b9-4198127c2a0a"
+        ],
+        "payment_claim_id": null
+      }
+    },
+    {
+      "request_uuid": "21baee71-02cb-4878-9b25-a737eea6dc34",
+      "answer": {
+        "action": "contact_client",
+        "explanation": "Собственные средства не покрыты, срок оплаты наступил.",
+        "source_ids": [
+          "erp-57d9d0fb-cedc-4fe1-8c8a-62ec41aae77d",
+          "comment-53a4269a-5bcf-4aa8-ab26-a29e25445c39"
+        ],
+        "payment_claim_id": null
+      }
+    },
+    {
+      "request_uuid": "da3a67a3-84c7-40a5-9b2a-a7733c263421",
+      "answer": {
+        "action": "contact_client",
+        "explanation": "Документы подтверждены, срок оплаты по заявке наступил.",
+        "source_ids": [
+          "erp-893ddf64-87a9-488b-9d6a-07e0dd22e13c",
+          "comment-7d92f282-c107-4f92-b5cc-e8d676b9cc8e"
+        ],
+        "payment_claim_id": null
+      }
+    },
+    {
+      "request_uuid": "c1f6aadb-253b-4b69-a78a-c7df26bdbe94",
+      "answer": {
+        "action": "contact_client",
+        "explanation": "Срок оплаты истек, документы подтверждены, собственных средств нет.",
+        "source_ids": [
+          "erp-0e8b875f-8fd6-46dd-80b0-c73b42955309",
+          "comment-9edfe92a-b9dc-4fe1-83e1-2906aa79f4bd"
+        ],
+        "payment_claim_id": null
+      }
+    },
+    {
+      "request_uuid": "446a99a6-08a2-4f13-bb20-382bd0002df7",
+      "answer": {
+        "action": "request_documents",
+        "explanation": "Документы не подтверждены, ожидается подтверждение доставки пакета клиентом.",
+        "source_ids": [
+          "erp-26e58aaa-1194-4a64-a5fb-4f2f539ab7e4",
+          "comment-566cad49-507d-488c-acf5-83b0454648ab"
+        ],
+        "payment_claim_id": null
+      }
+    }
+  ]
+}

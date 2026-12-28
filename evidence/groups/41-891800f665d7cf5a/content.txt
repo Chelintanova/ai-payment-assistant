@@ -1,0 +1,64 @@
+{
+  "results": [
+    {
+      "request_uuid": "cff74a66-d756-4cd8-adf1-5467ada3abce",
+      "answer": {
+        "action": "no_urgency",
+        "explanation": "Собственные средства покрыты и оплата подтверждена банком.",
+        "source_ids": [
+          "erp-006cd7ee-288b-4d36-8364-43c8fc57730f",
+          "comment-66567786-f823-49a3-8745-19cee9cbdadf"
+        ],
+        "payment_claim_id": "comment-66567786-f823-49a3-8745-19cee9cbdadf"
+      }
+    },
+    {
+      "request_uuid": "b3b7325b-f17c-4390-99d2-31a355a00e21",
+      "answer": {
+        "action": "request_documents",
+        "explanation": "Собственные средства не покрыты и отсутствуют подтвержденные документы.",
+        "source_ids": [
+          "erp-eaa7d350-a276-4099-ae1d-a8948caac493",
+          "comment-add42e05-2ee9-4742-86fb-3c8e5bb8abd1"
+        ],
+        "payment_claim_id": null
+      }
+    },
+    {
+      "request_uuid": "5a2f5336-3696-45e9-98fe-ab4ec4a616c3",
+      "answer": {
+        "action": "no_urgency",
+        "explanation": "Задолженность отсутствует и собственные средства полностью покрыты.",
+        "source_ids": [
+          "erp-8a8cf425-6e8e-405d-b07f-ac4b718445b1",
+          "comment-90916713-c9e3-4a62-8710-eba88d79419f"
+        ],
+        "payment_claim_id": "comment-90916713-c9e3-4a62-8710-eba88d79419f"
+      }
+    },
+    {
+      "request_uuid": "d7140456-9239-444e-bafd-a697ac9e7b82",
+      "answer": {
+        "action": "verify_payment",
+        "explanation": "Собственные средства не покрыты, а полная оплата является только заявленной.",
+        "source_ids": [
+          "erp-ae9e840a-53b1-40fd-b9f5-805e878b670e",
+          "comment-18447587-d68c-4126-bdbe-ac33a6820f4c"
+        ],
+        "payment_claim_id": "comment-18447587-d68c-4126-bdbe-ac33a6820f4c"
+      }
+    },
+    {
+      "request_uuid": "12026738-7bee-4834-aac9-05c8826aeac3",
+      "answer": {
+        "action": "no_urgency",
+        "explanation": "Собственные средства покрыты, а долг клиента остаётся.",
+        "source_ids": [
+          "erp-ee79b071-ace0-40db-af23-395be1670c7d",
+          "comment-8f5229bc-9a13-445e-ada7-99ab287a57ca"
+        ],
+        "payment_claim_id": null
+      }
+    }
+  ]
+}

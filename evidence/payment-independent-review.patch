@@ -1,0 +1,574 @@
+diff --git a/SHA256SUMS b/SHA256SUMS
+--- a/SHA256SUMS
++++ b/SHA256SUMS
+@@ -1,20 +1,20 @@
+ 74540467d9b4c27d3acda8d7a20f50f7406a14494e05262e4bf07d6e6a6c1c20  .gitignore
+ 1ddb9a59728fce39c0159c77b68986285b75b895766e0f8b968ebfd4cea2a122  BENCHMARK.md
+-be145f437ea7e73d564d3f52567e75696f335eb72766325fdd312679dcf88358  DEFENSE.md
++42c10ae26f74f4759d2eec1eeb503e02ea01360cec639bbbead2d32196cc5850  DEFENSE.md
+ 8b6e6012379a5e279aa70d3cb40d4a22d5be73d94f0eff6e87705125d4160b69  GROQ.md
+ ad9ac0eaa26a2934ee356b9c7944b3279802f656c26a4a1f56a81f78c57185a8  Makefile
+ 177e931fd104ff3dcb1f873584acf0e95dcd37481f492aa96508b96466be863a  OBSERVE.md
+-1060f03cb39a86a2c35a2872829cb05a1a0b3526653bd3fdbdfe2241e97a73b8  README.md
+-e712a4445dfea84fe741cd03bb031d3437abc5e0865b90bfe817e33d5ad5bdc9  REVIEW_LATEST.md
++a9af40eedbcea4fc16653d62b06c4fb412304fcdfb61352b06f7bec051c7b725  README.md
++e77025489e5e2b4b2ac677c59e4ffff4651f0680a1537d4c7c3758b4abfcdf67  REVIEW_LATEST.md
+ 1a375669a34fe0447d6f4b272a79d8015ded82284296996c4e4c7a9eff25d304  app/__init__.py
+-7ae6bb9c932058fda2d011a6cd1eff35f02044466a487a85a3a816d054772c63  app/__main__.py
++eef47d3d583ccf92372a8354484ca577f7739d4a3898e3c4562905d94db6c839  app/__main__.py
+ 87d30d65e0d02b46ac9477bd9acf08d0ecc5f48f79b4ebe99422d1e032ae0378  app/evidence.py
+-9b379f1d88edd6620d0fcada3ae1187919594a3e7e6806928e718294fe14759c  app/health.py
+-2a7d06566eab31d0748d6db95430b4eba965e4e92281557e7d8bf99902fa7cbc  app/input_data.py
+-8281b49ef1ac6fd140452dcdea55f615d278c6f03a5cf909809a2d39b6e84e1a  app/model.py
++da5d62c597d64fd6a4be6cb9745774da1b63fca6812dad10edfdda6e04588e2d  app/health.py
++65ba3a90a09610356c3641c693b5ade4d74735f098fd8a596783f8c4e3ca9fe4  app/input_data.py
++ff430fa05e0723bccf3e57e3224f044cf20fbb71ef7b034a591d232d35b9cfe4  app/model.py
+ 744b60e2ab739aaf78876eaa0506e58cada7196b296491b5f2b86269e6d0f018  app/observe.py
+-b5a2f4e3aec179003b1c0af8b61c336c309f64317a47b102d7eeda2620f3adc7  app/providers.py
+-a42c93b22680ea5c5e769a4bb69c6238728176860e201d16acd56722a705befc  app/report.py
+-a452eb9170eb63e0de87389efd20d4166f46ddb7467cc401c436fd82ab3f6af1  app/rules.py
++e396692850c0a206f962dab78f3441f1cc35b6b7a142fd551a906c0a679a5e33  app/providers.py
++4ac4394fa498f458b8e421b506cd41af0bde848509b21dab2cfc3e10baed4382  app/report.py
++0b2d7778693739855f693c3349cd9618ded05bb20262691c78b28a739800878b  app/rules.py
+ 90c7922bbb6f024dbea0199e09d777666354a198b107133626ab2e13a7f8dc88  benchmark.py
+ bc00c8396d0813b5b14f4b8a0be33419ecbf761ecf40d0bd003e9f22e8a47ce9  evidence/gpt-oss-v2-same20-evidence.zip
+@@ -96,5 +96,5 @@
+ d60a044ce7227828df1036066b27192e00d830917764d238adff8d26eb35e3d6  pyproject.toml
+ 5553b3ce01dd6401f58d6217fa524e1e74f387d98216a78a6a163f287647b9ad  replay.py
+-eb6691999ade493c0393eb5c50b09009aa91f8d2441913008ec92f0875979d5a  replay_combined.py
++95bc15113937649516aafa52eaa2a282d7a4e35a69d79d1c60c97aebb453bae3  replay_combined.py
+ 0ede597fdfef07b276c7b4e81295e67470b6405bd8c551af79b0f4ea4d513ac0  reports/combined/actual-app-validation.json
+ f6b3139a4b23316464ba0c3c80caee0d82400213f42336a18b3930e070106457  reports/combined/groq-v2-imported.jsonl
+@@ -108,5 +108,5 @@
+ d21ccafba726e0058ef40305af38c2967d097a8fb81889d5aaff68e1a0d89143  tests/test_benchmark.py
+ 5b4803cf0a6d7260b0dd488a2d0cd688ec6698e2766c91b54d50bbdd208df969  tests/test_cli.py
+-882a4fa9a4879be15c1567c4e7e32dc53b6524567c4e1460aee3f0db79f0c272  tests/test_combined_replay.py
++977ed22197960750750fdc81c57765a8934d2133c587fd5c35ae9b6b2f170fc3  tests/test_combined_replay.py
+ d8e62eb8a6f6a466181fe37d77935b483f8eba14b619dbf6abe66b631f1e49f4  tests/test_evidence.py
+ b1092340c02f0a87e4e1c7b809e87654a64debbafc86b327d713ef3b45b63adf  tests/test_groq20.py
+@@ -117,4 +117,5 @@
+ e11cebdea69949ae5b01e5942d63a434e5af6076b6c61d85778cbf65c9c01b24  tests/test_outage.py
+ 0009de19113a7142f222d323eef996b3258fbfa3ccdd3b90f395ee9d6cd9e04e  tests/test_profiles.py
++4c153c7331b12e66fa907980502bd9129b732ffec0f48e934dea1112f68295f1  tests/test_review.py
+ f10e5fe848a9410fd3d89f404099dcdaea50146b4f2aec56aa4f2114b9cd209c  tests/test_rules.py
+ 53a72ba7805a79ae42ec10a408abd3136b6927a9f2a2893094b26803d3b2880f  uv.lock
+diff --git a/DEFENSE.md b/DEFENSE.md
+--- a/DEFENSE.md
++++ b/DEFENSE.md
+@@ -7,7 +7,7 @@
+ ## Что измерено
+ 
+-В архиве лежат исходные материалы только Gemini 3 Flash Preview. Команда python replay.py воспроизводит частичный исторический результат. Из 300 строк проверку прошла 101. Ещё 170 не отправляли, десять затронул HTTP 503, один одиночный запрос остался без ответа, 18 заблокированы проверками входа. Для устаревшего набора все 300 требуют ручной проверки. Позиции 80 и 81 исходного отчёта проверьте вручную из-за возможных ошибок объяснения. Исторические формулировки сохранены. В первом пилоте Preview 20/20 действий верны и приняты, среднее 7,424 с по 19 доступным одиночным замерам. Групповое время с ними не смешивали.
++В evidence находятся материалы Gemini Preview и архивы экспериментов Groq и Qwen. Команда python replay.py воспроизводит частичный исторический результат. Из 300 строк проверку прошла 101. Ещё 170 не отправляли, десять затронул HTTP 503, один одиночный запрос остался без ответа, 18 заблокированы проверками входа. Для устаревшего набора все 300 требуют ручной проверки. Позиции 80 и 81 исходного отчёта проверьте вручную из-за возможных ошибок объяснения. Исторические формулировки сохранены. В первом пилоте Preview 20/20 действий верны и приняты, среднее 7,424 с по 19 доступным одиночным замерам. Групповое время с ними не смешивали.
+ 
+-Сводка отдельных экспериментов по переданным результатам, их исходные журналы в ZIP не входят. Время ниже — среднее одного запроса на одну заявку, без ожидания между запросами.
++Сводка отдельных экспериментов по переданным результатам, отдельно от проверки структурированных ответов. Время ниже — среднее одного запроса на одну заявку, без ожидания между запросами.
+ 
+ | Модель | Верные исходные действия | Принято в пилоте | Среднее, с |
+@@ -17,5 +17,5 @@
+ | Ollama Qwen2.5 3B | 4/20 | 1/20 | 5,426 (20) |
+ 
+-Оба теста Groq оценивались отдельной проверкой. Результат полного валидатора приложения на реальных ответах Groq пока неизвестен. V2 нашёл 6/6 заявлений, выдержал 3/3 инъекции. Отклонены четыре объяснения — две недоказанные просрочки, перепутанные стороны и отсутствие упоминания заявления. Подстройка по примерам могла завысить результаты. На 17 примерах вне калибровки исходные действия улучшились с 15 до 17, число принятых ответов снизилось с 14 до 13. Нужна независимая выборка. Переход на локальную модель может увеличить время ответа. У Qwen все действия оказались verify_payment, автоматический резерв отключён.
++Оба теста Groq оценивались отдельной проверкой. Полный валидатор приложения проверил все 20 ответов Groq v2. V2 нашёл 6/6 заявлений, выдержал 3/3 инъекции. Отклонены четыре объяснения — две недоказанные просрочки, перепутанные стороны и отсутствие упоминания заявления. Подстройка по примерам могла завысить результаты. На 17 примерах вне калибровки исходные действия улучшились с 15 до 17, число принятых ответов снизилось с 14 до 13. Нужна независимая выборка. Переход на локальную модель может увеличить время ответа. У Qwen все действия оказались verify_payment, автоматический резерв отключён.
+ 
+ Предлагаемый порядок после подтверждения бесплатных квот — Groq v2, отдельно разрешённый Gemini при недоступности, далее ручная проверка. Совместный вызов проверен только на имитациях. RAGAS не измерялся. Время кандидата неизвестно. Разработка с помощью Codex.
+diff --git a/README.md b/README.md
+--- a/README.md
++++ b/README.md
+@@ -13,10 +13,10 @@
+ ## Проверка без сети
+ 
+-В архиве есть примеры в папке `examples`. Воспроизведите предложения
+-без ключа и без вызова API. Сравните результат с `examples/demo.json`.
++После первой команды используйте созданный demo.jsonl. Сравните replay.json
++с report.json. Реальные сохранённые ответы воспроизводит `uv run python replay_combined.py`.
+ 
+ ```powershell
+-uv run python -m app "Заявки.json" --replay --journal examples/demo.jsonl -o replay.json
+-uv run python -m app "Устаревшие данные.json" --replay --journal examples/demo.jsonl -o stale.json
++uv run python -m app "Заявки.json" --replay --journal demo.jsonl -o replay.json
++uv run python -m app "Устаревшие данные.json" --replay --journal demo.jsonl -o stale.json
+ ```
+ 
+@@ -57,5 +57,5 @@
+ ## Совместимость с прежним интерфейсом
+ 
+-Старые --base-url и --model предназначены для ранее согласованных сервисов с OPENAI_API_KEY. Они не проверяют бесплатный тариф. Для Groq используйте только профиль. Не передавайте ключ Google другим сервисам.
++Старые --base-url и --model предназначены для ранее согласованных сервисов с OPENAI_API_KEY. Они не проверяют бесплатный тариф. Для Groq и Gemini используйте только профили и разные ключи. Не передавайте ключ Google другим сервисам.
+ 
+ ## Правила
+@@ -79,7 +79,6 @@
+ Проверка ограничена знакомыми оборотами и может пропустить перефразировку
+ или направить на проверку корректный ответ. Деньги считает только Python.
+-В архиве pilots/payment-pilot-v2.jsonl совместим с текущим промптом.
+-Для проверки семи ответов используйте --replay с этим журналом.
+-Остальные заявки не участвовали во втором пилоте. Приоритет действий
++Для проверки 20 ответов Groq v2 используйте --replay с журналом
++`reports/combined/groq-v2-imported.jsonl`. Приоритет действий
+ задают покрытие средств, документы, противоречие с банком и срок.
+ Программа ничего не отправляет клиентам и не меняет учётные системы.
+diff --git a/REVIEW_LATEST.md b/REVIEW_LATEST.md
+--- a/REVIEW_LATEST.md
++++ b/REVIEW_LATEST.md
+@@ -22,5 +22,5 @@
+ офлайн. Смешанный отчёт — 300 заявок: 101 структурированная рекомендация
+ (20 Groq v2 и 81 ранее полученная Gemini Preview), 170 не были отправлены
+-из-за сетевых и квотных ограничений эксперимента, 10 ответов HTTP 503,
++из-за сетевых и квотных ограничений эксперимента, 10 заявок затронули два групповых ответа HTTP 503,
+ один отсутствующий ответ, 18 предупреждений по исходным данным.
+ Смешанный отчёт не выдаётся за живой автоматический failover;
+diff --git a/app/__main__.py b/app/__main__.py
+--- a/app/__main__.py
++++ b/app/__main__.py
+@@ -12,5 +12,10 @@
+ from app.input_data import load_input
+ from app.observe import Monitor
+-from app.providers import GEMINI, GROQ, PROFILES
++from app.providers import (
++    GROQ,
++    PROFILES,
++    legacy_allowed,
++    profile_keys_ready,
++)
+ from app.report import Journal, report
+ 
+@@ -58,5 +63,8 @@
+             parser.error("Укажите новый файл метрик")
+         paths = (*paths, args.metrics)
+-    if len({p.resolve() for p in paths}) != len(paths):
++    existing = [p.stat() for p in paths if p.exists()]
++    if len({p.resolve() for p in paths}) != len(paths) or len(
++        {(s.st_dev, s.st_ino) for s in existing}
++    ) != len(existing):
+         parser.error("Вход, журнал и результат должны быть разными файлами")
+     try:
+@@ -84,8 +92,7 @@
+     if args.provider or (args.replay and args.backup_gemini):
+         profile = PROFILES[args.provider] if args.live else GROQ
+-        profiles = [profile] + ([GEMINI] if args.backup_gemini else [])
+         if args.live and (
+             not args.confirm_free
+-            or any(not os.getenv(p.env) for p in profiles)
++            or not profile_keys_ready(bool(args.backup_gemini), profile)
+         ):
+             parser.error("Подтвердите бесплатные проекты и проверьте ключи")
+@@ -120,15 +127,12 @@
+         if not args.model or not args.base_url:
+             parser.error("Для API укажите --model и --base-url")
+-        url = httpx.URL(args.base_url)
+-        if (
+-            (url.host or "").rstrip(".").lower() == "api.groq.com"
+-            or args.model == GROQ.model
+-            or url.scheme != "https"
+-            or not url.host
+-            or url.userinfo
+-            or url.query
+-            or url.fragment
+-        ):
+-            parser.error("Нужен HTTPS URL без параметров и учётных данных")
++        try:
++            url = httpx.URL(args.base_url)
++        except (httpx.InvalidURL, ValueError):
++            parser.error("Некорректный адрес сервиса")
++        if not legacy_allowed(url, args.model):
++            parser.error(
++                "Проверьте URL и модель. Для Groq и Gemini нужен профиль"
++            )
+         key = os.getenv("OPENAI_API_KEY")
+         if not key:
+diff --git a/app/health.py b/app/health.py
+--- a/app/health.py
++++ b/app/health.py
+@@ -9,5 +9,10 @@
+ 
+ from app.input_data import load_input
+-from app.providers import GROQ, PROFILES, payload_for
++from app.providers import (
++    PROFILES,
++    legacy_allowed,
++    payload_for,
++    profile_keys_ready,
++)
+ from app.report import Journal, cache_key
+ from app.rules import analyze
+@@ -40,9 +45,5 @@
+                 not args.base_url
+                 and not args.model
+-                and os.getenv(profile.env)
+-                and (
+-                    not args.backup_gemini
+-                    or (profile == GROQ and os.getenv("OPENAI_API_KEY"))
+-                )
++                and profile_keys_ready(args.backup_gemini, profile)
+             )
+             state["billing"] = "not_checked"
+@@ -55,11 +56,5 @@
+                 args.model
+                 and os.getenv("OPENAI_API_KEY")
+-                and args.model != GROQ.model
+-                and (url.host or "").rstrip(".").lower() != "api.groq.com"
+-                and url.scheme == "https"
+-                and url.host
+-                and not url.userinfo
+-                and not url.query
+-                and not url.fragment
++                and legacy_allowed(url, args.model)
+             )
+         elif args.mode == "replay":
+diff --git a/app/input_data.py b/app/input_data.py
+--- a/app/input_data.py
++++ b/app/input_data.py
+@@ -81,3 +81,6 @@
+ def load_input(path: str | Path) -> InputData:
+     """Читает JSON, сохраняя порядок и повторы записей."""
+-    return InputData.model_validate_json(Path(path).read_bytes())
++    data = InputData.model_validate_json(Path(path).read_bytes())
++    if len({r.request_uuid for r in data.requests}) != len(data.requests):
++        raise ValueError("Duplicate request UUID")
++    return data
+diff --git a/app/model.py b/app/model.py
+--- a/app/model.py
++++ b/app/model.py
+@@ -99,4 +99,5 @@
+ 
+     single_attempt: bool = False
++    incomplete: bool = False
+     stopped: str | None = None
+     events: list[str] = field(default_factory=list)
+@@ -128,8 +129,14 @@
+             if response.is_success:
+                 try:
+-                    value = response.json()["choices"][0]["message"]["content"]
++                    choice = response.json()["choices"][0]
++                    if choice.get("finish_reason", "stop") != "stop":
++                        if guard is None:
++                            return None
++                        guard.incomplete = True
++                    value = choice["message"]["content"]
+                 except (
+                     ValueError,
+                     TypeError,
++                    AttributeError,
+                     KeyError,
+                     IndexError,
+diff --git a/app/providers.py b/app/providers.py
+--- a/app/providers.py
++++ b/app/providers.py
+@@ -70,4 +70,28 @@
+ 
+ 
++def profile_keys_ready(backup: bool, profile: Profile) -> bool:
++    key = os.getenv(profile.env, "")
++    if not key.isascii() or not key.isprintable() or " " in key or not key:
++        return False
++    if os.getenv(GEMINI.env) == os.getenv(GROQ.env):
++        return False
++    return not backup or (
++        profile == GROQ and profile_keys_ready(False, GEMINI)
++    )
++
++
++def legacy_allowed(url: httpx.URL, model: str) -> bool:
++    return bool(
++        url.scheme == "https"
++        and url.host
++        and url.host.rstrip(".").lower()
++        not in {httpx.URL(p.url).host for p in PROFILES.values()}
++        and model not in {p.model for p in PROFILES.values()}
++        and not url.userinfo
++        and not url.query
++        and not url.fragment
++    )
++
++
+ def payload_for(f: Facts, header: dict[str, str]) -> dict[str, Any]:
+     body = prompt(f, header["model"])
+diff --git a/app/report.py b/app/report.py
+--- a/app/report.py
++++ b/app/report.py
+@@ -95,5 +95,12 @@
+                     ):
+                         key = cache_key(entry["id"], entry.get("request"))
+-                        self.entries[key] = entry
++                        previous = self.entries.setdefault(key, entry)
++                        if previous != entry:
++                            # Do not retry ambiguous evidence.
++                            self.entries[key] = {
++                                "id": entry["id"],
++                                "request": entry["request"],
++                                "response": None,
++                            }
+                 except (ValueError, RecursionError):
+                     continue
+@@ -104,5 +111,6 @@
+                 print(file=out)
+                 self.needs_newline = False
+-            print(json.dumps(entry, ensure_ascii=False), file=out)
++            line = json.dumps(entry, ensure_ascii=False)
++            print(line.encode("utf8", "backslashreplace").decode(), file=out)
+ 
+     def cached(self, f: Facts) -> bool:
+@@ -113,4 +121,5 @@
+         self.source = "missing"
+         self.guard.events.clear()
++        self.guard.incomplete = False
+         self.http_ms = None
+         named = "provider" in self.header
+@@ -171,4 +180,6 @@
+                 self.http_ms = (perf_counter() - started) * 1000
+             entry = {"id": uid, "request": payload, "response": raw}
++            if self.guard.incomplete:
++                entry["incomplete"] = True
+             if self.guard.stopped:
+                 entry["provider_failure"] = self.guard.stopped
+@@ -176,7 +187,10 @@
+             self.entries[key] = entry
+         if entry.get("provider_failure"):
+-            self.failure = entry["provider_failure"]
++            failure = entry["provider_failure"]
++            if not isinstance(failure, str) or raw is not None:
++                raise ValueError("Invalid failure record")
++            self.failure = failure
+             raise ProviderFailed
+-        if not isinstance(raw, str):
++        if entry.get("incomplete") or not isinstance(raw, str):
+             raise ValueError("no response")
+         answer = Answer.model_validate_json(raw)
+diff --git a/app/rules.py b/app/rules.py
+--- a/app/rules.py
++++ b/app/rules.py
+@@ -1,5 +1,5 @@
+ """Проверенные факты и допустимое действие по заявке."""
+ 
+-from collections import defaultdict
++from collections import Counter, defaultdict
+ from dataclasses import dataclass
+ from datetime import timedelta
+@@ -104,4 +104,13 @@
+             issues.append(f"invalid_{name}")
+ 
++    # Money events already have a separate deduplication rule.
++    identifiers = Counter(
++        [
++            *(r.record_id for r in data.requests),
++            *unique.keys(),
++            *(doc.record_id for doc in data.documents),
++            *(c.comment_id for c in data.comments),
++        ]
++    )
+     results = []
+     for request in data.requests:
+@@ -109,4 +118,14 @@
+         warnings = issues.copy()
+         debt = uncovered = None
++        refs = (
++            request.record_id,
++            *(e.event_id for e in events[uid]),
++            *(d.record_id for d in documents[uid]),
++        )
++        if any(
++            not k.strip() or identifiers[k] != 1
++            for k in (*refs, *(c.comment_id for c in comments[uid]))
++        ):
++            warnings.append("ambiguous_source_id")
+         if request.nominal_minor is None:
+             warnings.append("unknown_nominal")
+@@ -142,9 +161,5 @@
+                 documents_confirmed=confirmed,
+                 due=request.due_date <= data.checked_at.date(),
+-                record_ids=(
+-                    request.record_id,
+-                    *(e.event_id for e in events[uid]),
+-                    *(d.record_id for d in documents[uid]),
+-                ),
++                record_ids=refs,
+                 comments=tuple(comments[uid]),
+                 warnings=tuple(warnings),
+diff --git a/replay_combined.py b/replay_combined.py
+--- a/replay_combined.py
++++ b/replay_combined.py
+@@ -138,4 +138,5 @@
+         "Groq replay not deterministic",
+     )
++    validations = []
+     full_app_accepted = 0
+     rows: list[dict[str, Any]] = []
+@@ -180,4 +181,21 @@
+             row["fallback"] = False
+             row["origin_selection"] = "offline_priority_groq_v2"
++            validations.append(
++                dict(
++                    ordinal=evidence["ordinal"],
++                    source_position=evidence["source_position"],
++                    accepted=rr["structured_valid"],
++                    expected=evidence["expected_action"],
++                    actual=rr["action"],
++                    comment=rr["payment_claim_id"]
++                    == evidence["expected_payment_claim_id"],
++                    error="",
++                    standalone=evidence["standalone_verdict"],
++                    request_sha256=evidence["request_sha256"],
++                    raw_response_sha256=evidence["raw_response_sha256"],
++                    response_content_sha256=evidence["content_utf8_sha256"],
++                    operational_explanation=rr["explanation"],
++                )
++            )
+             full_app_accepted += 1
+         elif status == "accepted":
+@@ -263,4 +281,9 @@
+         unlinked_comment_ids=old["unlinked_comment_ids"],
+     )
++    validations.sort(key=lambda item: item["ordinal"])
++    write_exact(
++        out / "actual-app-validation.json",
++        json.dumps(validations, ensure_ascii=False, indent=2).encode(),
++    )
+     write_exact(out / "main-combined.json", compact(result))
+     write_exact(out / "stale.json", stale_raw)
+diff --git a/tests/test_combined_replay.py b/tests/test_combined_replay.py
+--- a/tests/test_combined_replay.py
++++ b/tests/test_combined_replay.py
+@@ -23,4 +23,6 @@
+         name: hashlib.sha256((out / name).read_bytes()).hexdigest()
+         for name in (
++            "actual-app-validation.json",
++            "summary.json",
+             "main-combined.json",
+             "stale.json",
+@@ -34,4 +36,8 @@
+         for name in first
+     }
++    for name in first:
++        assert (out / name).read_bytes() == (
++            ROOT / "reports" / "combined" / name
++        ).read_bytes()
+     report = json.loads((out / "main-combined.json").read_bytes())
+     rows = report["requests"]
+diff --git a/tests/test_review.py b/tests/test_review.py
+new file mode 100644
+--- /dev/null
++++ b/tests/test_review.py
+@@ -0,0 +1,123 @@
++import json
++import sys
++from pathlib import Path
++
++import httpx
++import pytest
++
++from app.__main__ import main
++from app.health import main as health
++from app.input_data import load_input
++from app.model import demo
++from app.providers import GEMINI, GROQ
++from app.report import Journal, report
++from app.rules import analyze
++
++SRC = Path(__file__).resolve().parents[1] / "Заявки.json"
++
++
++@pytest.mark.parametrize("kind", ["conflict", "bad_failure"])
++def test_journal_conflict(tmp_path: Path, kind: str) -> None:
++    path = tmp_path / "log"
++    data = load_input(SRC)
++    log = Journal(path, {"mode": "demo", "model": "test"})
++    first = report(data, log)["requests"]
++    lines = path.read_bytes().splitlines()
++    entry = json.loads(lines[1])
++    if kind == "conflict":
++        lines.insert(1, json.dumps(dict(entry, response=None)).encode())
++    else:
++        lines[1] = json.dumps(dict(entry, provider_failure=["503"])).encode()
++    path.write_bytes(b"\n".join(lines))
++    snapshot = path.read_bytes()
++    replay = report(data, Journal(path, None))["requests"]
++    assert replay[0]["warnings"] == ["missing_or_invalid_answer"]
++    assert first[1:] == replay[1:]
++    assert path.read_bytes() == snapshot
++
++
++@pytest.mark.parametrize("kind", ["unicode", "length"])
++def test_bad_completion(tmp_path: Path, kind: str) -> None:
++    data = load_input(SRC)
++    f = analyze(data)[0][0]
++    path = tmp_path / "log"
++
++    choice_text = demo(f) if kind == "length" else "\ud800"
++
++    def send(request: httpx.Request) -> httpx.Response:
++        choice = {
++            "finish_reason": "length" if kind == "length" else "stop",
++            "message": {"content": choice_text},
++        }
++        return httpx.Response(200, content=json.dumps({"choices": [choice]}))
++
++    with httpx.Client(
++        transport=httpx.MockTransport(send), base_url=GROQ.url
++    ) as client:
++        result = report(data, Journal(path, GROQ.header()), client)
++    assert len(result["requests"]) == 300
++    assert result["requests"][0]["action"] == "review"
++    saved = json.loads(path.read_bytes().splitlines()[1])
++    assert saved["response"] == choice_text
++    assert result == report(data, Journal(path, None))
++
++
++def test_duplicate_ids(tmp_path: Path) -> None:
++    data = load_input(SRC)
++    a, b = analyze(data)[0][:2]
++    a.comments[0].comment_id = b.comments[0].comment_id
++    facts, _ = analyze(data)
++    assert all("ambiguous_source_id" in f.warnings for f in facts[:2])
++    assert facts[0].client_debt_minor == a.client_debt_minor
++    assert not facts[2].warnings
++    data.requests.append(data.requests[0])
++    path = tmp_path / "data"
++    path.write_text(data.model_dump_json(), encoding="utf8")
++    with pytest.raises(ValueError, match="Duplicate request UUID"):
++        load_input(path)
++
++
++@pytest.mark.parametrize("kind", ["keys", "legacy", "hardlink"])
++def test_preflight(
++    tmp_path: Path, monkeypatch: pytest.MonkeyPatch, kind: str
++) -> None:
++    monkeypatch.setattr(
++        httpx.Client, "send", lambda *a, **kw: pytest.fail("HTTP")
++    )
++    monkeypatch.setenv(GEMINI.env, "offline")
++    monkeypatch.setenv(GROQ.env, "offline" if kind == "keys" else "distinct")
++    path = tmp_path / "data"
++    path.write_bytes(SRC.read_bytes())
++    out = tmp_path / "out"
++    log = tmp_path / "log"
++    args = ["--provider", "groq"]
++    if kind == "hardlink":
++        out.hardlink_to(path)
++    elif kind == "legacy":
++        args = ["--base-url", GEMINI.url, "--model", "test"]
++    if kind != "hardlink":
++        monkeypatch.setattr(
++            sys, "argv", ["health", str(path), "--mode", "live", *args]
++        )
++        with pytest.raises(SystemExit) as code:
++            health()
++        assert code.value.code == 1
++    monkeypatch.setattr(
++        sys,
++        "argv",
++        [
++            "app",
++            str(path),
++            "--live",
++            *args,
++            "-o",
++            str(out),
++            "--journal",
++            str(log),
++        ]
++        + (["--confirm-free"] if kind != "legacy" else []),
++    )
++    with pytest.raises(SystemExit) as code:
++        main()
++    assert code.value.code == 2
++    assert path.read_bytes() == SRC.read_bytes() and not log.exists()

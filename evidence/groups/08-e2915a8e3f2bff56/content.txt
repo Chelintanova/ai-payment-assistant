@@ -1,0 +1,64 @@
+{
+  "results": [
+    {
+      "request_uuid": "f80da6e3-4151-41ab-8294-7aadb5d1e6f7",
+      "answer": {
+        "action": "request_documents",
+        "explanation": "Собственные средства не покрыты и документы не подтверждены, необходимо запросить оригиналы.",
+        "source_ids": [
+          "erp-48c2619c-53db-4fc8-a96a-019209784290",
+          "comment-4f7b4cb2-0f05-4f14-b150-3d715f7d92b1"
+        ],
+        "payment_claim_id": null
+      }
+    },
+    {
+      "request_uuid": "50b5fc3a-9c7e-4f37-b973-064c0a758336",
+      "answer": {
+        "action": "no_urgency",
+        "explanation": "Собственные средства полностью покрыты, задолженность клиента отсутствует.",
+        "source_ids": [
+          "erp-728a7d13-b6ca-4377-a00d-edf7e7845cdc",
+          "comment-a88ceb23-e24b-432e-b310-3c297ff757b2"
+        ],
+        "payment_claim_id": "comment-a88ceb23-e24b-432e-b310-3c297ff757b2"
+      }
+    },
+    {
+      "request_uuid": "1f8d4188-d437-492f-8e72-8f001b900bdb",
+      "answer": {
+        "action": "contact_client",
+        "explanation": "Документы подтверждены, но сохраняется долг и непокрытые средства, срок оплаты наступил.",
+        "source_ids": [
+          "erp-fd2c8872-4d93-4969-9b4f-7f6cd938ca5a",
+          "comment-3c402e1e-2cd3-47b5-838c-d07e037047f3"
+        ],
+        "payment_claim_id": null
+      }
+    },
+    {
+      "request_uuid": "7edf08f0-a540-4dfe-8401-49f9319c8934",
+      "answer": {
+        "action": "verify_payment",
+        "explanation": "Заявлена полная оплата, однако в системе числится задолженность и непокрытые средства.",
+        "source_ids": [
+          "erp-45cc9384-2afe-4b30-9851-4f74ae548be8",
+          "comment-7adbd58b-69a2-41ab-ad23-dff98d97f180"
+        ],
+        "payment_claim_id": "comment-7adbd58b-69a2-41ab-ad23-dff98d97f180"
+      }
+    },
+    {
+      "request_uuid": "fb978e30-51cb-4fba-928d-e502235164b4",
+      "answer": {
+        "action": "request_documents",
+        "explanation": "Собственные средства не покрыты и документы не подтверждены, требуется завершить оформление.",
+        "source_ids": [
+          "erp-a2e90cb8-a6f6-47a7-b899-4bd9e28d1b32",
+          "comment-7bee8535-66ce-4738-971e-aef67ecedd07"
+        ],
+        "payment_claim_id": null
+      }
+    }
+  ]
+}

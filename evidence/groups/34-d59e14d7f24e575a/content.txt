@@ -1,0 +1,63 @@
+{
+  "results": [
+    {
+      "request_uuid": "9db9271d-3f54-4dc4-b390-6677471e508a",
+      "answer": {
+        "action": "contact_client",
+        "explanation": "Срок оплаты наступил, требуется связаться с клиентом по задолженности.",
+        "source_ids": [
+          "erp-8476519f-3e1d-473a-865c-5ccd9b2420b6",
+          "comment-75bedc86-d230-411e-941e-101ebe6375f9"
+        ],
+        "payment_claim_id": null
+      }
+    },
+    {
+      "request_uuid": "71745d1d-5c0f-42cf-9d10-3ad2de6729c6",
+      "answer": {
+        "action": "verify_payment",
+        "explanation": "Заявлена полная оплата, необходимо проверить поступление средств в банк.",
+        "source_ids": [
+          "erp-a5e8a134-3dc2-4dfd-ab79-7ea1361ec4d9",
+          "comment-2de90d32-a080-46d5-ab4b-b33c87efa6c8"
+        ],
+        "payment_claim_id": "comment-2de90d32-a080-46d5-ab4b-b33c87efa6c8"
+      }
+    },
+    {
+      "request_uuid": "1bf3da21-ce91-498f-8064-9b3c7b658f61",
+      "answer": {
+        "action": "contact_client",
+        "explanation": "Срок платежа наступил при наличии непокрытых собственных средств.",
+        "source_ids": [
+          "erp-dcd88743-f511-46b6-9dda-58894145c0f3",
+          "comment-d4c443c1-9111-448b-b0fd-c33f7b90f885"
+        ],
+        "payment_claim_id": null
+      }
+    },
+    {
+      "request_uuid": "dfa7c3d5-d407-4289-ab57-406122a69947",
+      "answer": {
+        "action": "request_documents",
+        "explanation": "Документы не подтверждены, необходимо запросить комплект у перевозчика.",
+        "source_ids": [
+          "erp-118a6e8b-451a-46ef-a8dd-8369b7e09115",
+          "comment-7ada685a-1ac5-45b8-bce5-6a0127e8fff0"
+        ],
+        "payment_claim_id": null
+      }
+    },
+    {
+      "request_uuid": "4f7af900-e415-49c8-bfa3-578ffa33fab0",
+      "answer": {
+        "action": "contact_client",
+        "explanation": "Срок оплаты прошел, задолженность перед компанией остается открытой.",
+        "source_ids": [
+          "erp-114d368a-ca60-4ff2-9909-0e78b0b6bf6c"
+        ],
+        "payment_claim_id": null
+      }
+    }
+  ]
+}

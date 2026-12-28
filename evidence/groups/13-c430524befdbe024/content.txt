@@ -1,0 +1,63 @@
+{
+  "results": [
+    {
+      "request_uuid": "24de1a2c-f405-4f0b-8012-0323b7ad4697",
+      "answer": {
+        "action": "request_documents",
+        "explanation": "Собственные средства не покрыты и документы не подтверждены",
+        "source_ids": [
+          "erp-0b88ce0f-cf8e-42f2-9728-e85129b200f9",
+          "comment-7246cdde-47c5-41c4-977a-b9193d417066"
+        ],
+        "payment_claim_id": null
+      }
+    },
+    {
+      "request_uuid": "a5a89945-a1b0-455c-a120-0509586c48c8",
+      "answer": {
+        "action": "verify_payment",
+        "explanation": "Заявлена полная оплата при наличии положительного долга",
+        "source_ids": [
+          "erp-f1269725-e1cb-4331-a39a-c006d8f7d315",
+          "comment-862b0020-a0e9-4b50-9b63-f6d9ae4b3a50"
+        ],
+        "payment_claim_id": "comment-862b0020-a0e9-4b50-9b63-f6d9ae4b3a50"
+      }
+    },
+    {
+      "request_uuid": "d296ec67-1a7e-4c45-a3e0-4f975189cee7",
+      "answer": {
+        "action": "contact_client",
+        "explanation": "Срок оплаты наступил при наличии долга и подтвержденных документах",
+        "source_ids": [
+          "erp-10be0e70-ada8-4aa2-88a2-78f5cd0085b6",
+          "comment-a8038199-d899-4b94-addb-a78201fe36eb"
+        ],
+        "payment_claim_id": null
+      }
+    },
+    {
+      "request_uuid": "ff708007-960b-46dc-8362-fcef2c877f65",
+      "answer": {
+        "action": "no_urgency",
+        "explanation": "Собственные средства компании полностью покрыты",
+        "source_ids": [
+          "erp-708ac9d9-4815-430b-b1ae-b162446267f1",
+          "comment-1feb9f36-9205-4cf6-8e5b-8649d060bf3f"
+        ],
+        "payment_claim_id": "comment-1feb9f36-9205-4cf6-8e5b-8649d060bf3f"
+      }
+    },
+    {
+      "request_uuid": "578df99b-88b4-47fa-ad05-6ee89f182cbc",
+      "answer": {
+        "action": "contact_client",
+        "explanation": "Наступил срок оплаты подтвержденной поставки",
+        "source_ids": [
+          "erp-2c761fc2-369c-4415-9886-b8fff8a295f6"
+        ],
+        "payment_claim_id": null
+      }
+    }
+  ]
+}

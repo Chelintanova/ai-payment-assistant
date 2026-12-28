@@ -1,0 +1,64 @@
+{
+  "results": [
+    {
+      "request_uuid": "ba929368-dfe7-4ecb-b472-e3d6d1b3e641",
+      "answer": {
+        "action": "request_documents",
+        "explanation": "Собственные средства не покрыты и документы не подтверждены.",
+        "source_ids": [
+          "erp-6abc0936-87c5-480e-88df-1742ad4416d8",
+          "comment-ab6492a8-77f3-44df-9a2f-ceb59816944f"
+        ],
+        "payment_claim_id": null
+      }
+    },
+    {
+      "request_uuid": "b42ed63c-9558-405f-908a-f390742dbf5b",
+      "answer": {
+        "action": "contact_client",
+        "explanation": "Срок оплаты наступил и требуется связаться с клиентом.",
+        "source_ids": [
+          "erp-9bbb5215-41c9-4cc3-8293-cdbac28efc42",
+          "comment-7e659509-fda1-42c4-924f-6d8d5882bf0a"
+        ],
+        "payment_claim_id": null
+      }
+    },
+    {
+      "request_uuid": "93d6b3af-c44b-4c63-8600-f1452cc4b4cb",
+      "answer": {
+        "action": "no_urgency",
+        "explanation": "Задолженность отсутствует и собственные средства полностью покрыты.",
+        "source_ids": [
+          "erp-6097e9d0-caf5-4773-9dbf-b279490b6b73",
+          "comment-1e1fb5a4-82ef-4a11-96e3-9016563f0205"
+        ],
+        "payment_claim_id": "comment-1e1fb5a4-82ef-4a11-96e3-9016563f0205"
+      }
+    },
+    {
+      "request_uuid": "0641a5f0-0f60-4a4c-bed0-b25f7e1ca97c",
+      "answer": {
+        "action": "no_urgency",
+        "explanation": "Собственные средства покрыты, а долг клиента остается.",
+        "source_ids": [
+          "erp-080aaf36-ec8e-484f-bb4d-5628ec8ada36",
+          "comment-ee67191b-7c0a-4bb7-981f-fa0c4822d009"
+        ],
+        "payment_claim_id": null
+      }
+    },
+    {
+      "request_uuid": "40c8ca82-9ed9-4c94-a8e4-ab21ab68eded",
+      "answer": {
+        "action": "verify_payment",
+        "explanation": "Оплата заявлена сотрудником, необходимо проверить поступление средств.",
+        "source_ids": [
+          "erp-f9365184-edfe-4846-b3ed-692400ff8c8e",
+          "comment-3b6100e4-5cc1-4222-9031-de67ab3d5904"
+        ],
+        "payment_claim_id": "comment-3b6100e4-5cc1-4222-9031-de67ab3d5904"
+      }
+    }
+  ]
+}

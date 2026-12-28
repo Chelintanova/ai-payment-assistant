@@ -1,0 +1,64 @@
+{
+  "results": [
+    {
+      "request_uuid": "1e427796-3b23-4c22-92ad-48d5cc89c2bd",
+      "answer": {
+        "action": "no_urgency",
+        "explanation": "Собственные средства покрыты, а долг клиента остается.",
+        "source_ids": [
+          "erp-4e7cd2f7-8415-43de-81c6-ee0f3631d552",
+          "comment-10d5ec6a-9c4f-4a51-b3fb-aee3e4e0bae4"
+        ],
+        "payment_claim_id": null
+      }
+    },
+    {
+      "request_uuid": "9537173a-34b9-4b3b-8533-1311a3b28fcd",
+      "answer": {
+        "action": "verify_payment",
+        "explanation": "Оплата заявлена как полная, необходимо подтвердить поступление средств.",
+        "source_ids": [
+          "erp-4a0a9a2e-e269-4c87-9d6a-24413e22a82e",
+          "comment-a39ca834-ef26-4990-975e-f433a9ea2e01"
+        ],
+        "payment_claim_id": "comment-a39ca834-ef26-4990-975e-f433a9ea2e01"
+      }
+    },
+    {
+      "request_uuid": "7c970d8e-c5de-4c5f-afdc-2aaacf806862",
+      "answer": {
+        "action": "contact_client",
+        "explanation": "Срок оплаты наступил, необходимо связаться с клиентом для уточнения.",
+        "source_ids": [
+          "erp-91ca76be-df99-4d1d-b052-ad7f7466ab80",
+          "comment-153b4a79-a8e5-4410-b452-0176ec56752a"
+        ],
+        "payment_claim_id": null
+      }
+    },
+    {
+      "request_uuid": "4c0ef39e-e6c4-45d7-84a7-e83baec8faf2",
+      "answer": {
+        "action": "request_documents",
+        "explanation": "Документы не подтверждены, требуется запросить оригиналы у контрагента.",
+        "source_ids": [
+          "erp-7e18bf67-e928-4026-9e2a-25953445591f",
+          "comment-c6c79fd2-7400-4f6a-a123-164ba525d580"
+        ],
+        "payment_claim_id": null
+      }
+    },
+    {
+      "request_uuid": "fbae67ce-d466-47b7-9f27-6b73f6379419",
+      "answer": {
+        "action": "request_documents",
+        "explanation": "Требуется подтверждение документов для завершения процесса по заявке.",
+        "source_ids": [
+          "erp-2e07a53c-7342-4662-a8a0-6476d10015cc",
+          "comment-75002705-1613-4238-b14e-729cb7fb5360"
+        ],
+        "payment_claim_id": null
+      }
+    }
+  ]
+}

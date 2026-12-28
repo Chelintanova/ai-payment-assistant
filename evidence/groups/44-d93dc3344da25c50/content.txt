@@ -1,0 +1,64 @@
+{
+  "results": [
+    {
+      "request_uuid": "f890aee3-7dad-4733-90c9-4e431b2a34ff",
+      "answer": {
+        "action": "no_urgency",
+        "explanation": "Собственные средства покрыты, а долг клиента остается",
+        "source_ids": [
+          "erp-2a57e089-1ee5-4700-a041-07f39ae02b9c",
+          "comment-1260b870-d848-448b-a6f8-1a686670240f"
+        ],
+        "payment_claim_id": null
+      }
+    },
+    {
+      "request_uuid": "c26edebe-a79c-4d79-86bc-2c10eef8c39f",
+      "answer": {
+        "action": "request_documents",
+        "explanation": "Требуется подтверждение оригиналов документов",
+        "source_ids": [
+          "erp-a13dc617-b6a4-4144-a121-0e6241a08e20",
+          "comment-629eec74-4c38-4690-a1b8-9d46ed789375"
+        ],
+        "payment_claim_id": null
+      }
+    },
+    {
+      "request_uuid": "7f94503c-65a9-4e2e-aac0-8f0bba731fcc",
+      "answer": {
+        "action": "contact_client",
+        "explanation": "Срок оплаты наступил при наличии долга",
+        "source_ids": [
+          "erp-61988f2f-bbb5-41ba-9478-70426eb9cca9",
+          "comment-b4aaa02b-cc8c-4737-a89e-24daaecfdb5c"
+        ],
+        "payment_claim_id": null
+      }
+    },
+    {
+      "request_uuid": "a685ee49-0037-443d-9b2e-8cf78542bdb3",
+      "answer": {
+        "action": "no_urgency",
+        "explanation": "Задолженность полностью погашена",
+        "source_ids": [
+          "erp-bd4f68a9-468a-4506-aa8d-99360bef3b76",
+          "comment-fe0ab3da-c954-45c2-b9f3-26f20ff6a9fe"
+        ],
+        "payment_claim_id": "comment-fe0ab3da-c954-45c2-b9f3-26f20ff6a9fe"
+      }
+    },
+    {
+      "request_uuid": "f3bd8a5b-9785-440d-8423-a595f2d53767",
+      "answer": {
+        "action": "verify_payment",
+        "explanation": "Заявлена полная оплата, необходимо проверить поступление",
+        "source_ids": [
+          "erp-24fc2e5a-e3cd-45b8-84c3-55c5b68a2080",
+          "comment-3f362e3a-8d5e-455c-b5ad-702454d0d7bb"
+        ],
+        "payment_claim_id": "comment-3f362e3a-8d5e-455c-b5ad-702454d0d7bb"
+      }
+    }
+  ]
+}

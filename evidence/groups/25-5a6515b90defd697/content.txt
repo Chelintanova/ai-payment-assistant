@@ -1,0 +1,60 @@
+{
+  "results": [
+    {
+      "request_uuid": "718c4e2b-8b97-48bc-8ae9-87824119746e",
+      "answer": {
+        "action": "contact_client",
+        "explanation": "Срок оплаты наступил и документы подтверждены, но задолженность сохраняется.",
+        "source_ids": [
+          "erp-db75befd-9b20-404e-b852-6c2f72833635"
+        ],
+        "payment_claim_id": null
+      }
+    },
+    {
+      "request_uuid": "2986ccec-3728-44e9-9181-ae8ca83173b1",
+      "answer": {
+        "action": "contact_client",
+        "explanation": "Срок оплаты наступил и документы подтверждены, долг не погашен.",
+        "source_ids": [
+          "erp-e1fbd434-80b3-4932-a9d6-fc434c15c6c7"
+        ],
+        "payment_claim_id": null
+      }
+    },
+    {
+      "request_uuid": "21e49db7-24a9-4d7b-8bab-d2e5f43f00ab",
+      "answer": {
+        "action": "contact_client",
+        "explanation": "Документы подтверждены и срок наступил, задолженность остается.",
+        "source_ids": [
+          "erp-54617044-f5de-4df2-94e0-0b627f2e85d2"
+        ],
+        "payment_claim_id": null
+      }
+    },
+    {
+      "request_uuid": "c7d47732-65d3-4736-98e9-7673aa4785e2",
+      "answer": {
+        "action": "contact_client",
+        "explanation": "Срок оплаты наступил при подтвержденных документах, долг не закрыт.",
+        "source_ids": [
+          "erp-449b03a0-0c39-4601-990b-6b7e9ce5c8c1"
+        ],
+        "payment_claim_id": null
+      }
+    },
+    {
+      "request_uuid": "17948d8f-0625-49de-8c6a-28332e2ec8e1",
+      "answer": {
+        "action": "verify_payment",
+        "explanation": "Срок наступил и документы в порядке, но при заявленной полной оплате долг остается.",
+        "source_ids": [
+          "erp-4f083ad0-3037-46f6-86ee-ca5592176a99",
+          "comment-aaaec77d-5d72-4921-af1f-add2e2dcaad6"
+        ],
+        "payment_claim_id": "comment-aaaec77d-5d72-4921-af1f-add2e2dcaad6"
+      }
+    }
+  ]
+}

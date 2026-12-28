@@ -3,8 +3,13 @@ name = "payment-assistant"
 version = "0.1.0"
 requires-python = ">=3.12,<3.13"
 dependencies = [
-    "httpx>=0.28,<1",
+    "httpx[socks]>=0.28,<1",
     "pydantic>=2,<3",
+]
+
+[project.optional-dependencies]
+planning = [
+    "tiktoken==0.14.0",
 ]
 
 [dependency-groups]
@@ -27,4 +32,5 @@ strict = true
 files = ["app", "tests"]
 
 [tool.pytest.ini_options]
+pythonpath = ["."]
 testpaths = ["tests"]

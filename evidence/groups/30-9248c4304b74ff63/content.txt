@@ -1,0 +1,64 @@
+{
+  "results": [
+    {
+      "request_uuid": "6168840e-602f-43f2-8671-03adb9939241",
+      "answer": {
+        "action": "request_documents",
+        "explanation": "Документы по заявке не подтверждены.",
+        "source_ids": [
+          "erp-babbc7d6-86ca-472f-82b5-928cae55797f",
+          "comment-e51d4659-2a3f-4729-8651-19d9c2ced118"
+        ],
+        "payment_claim_id": null
+      }
+    },
+    {
+      "request_uuid": "d5e16499-f077-4da2-9861-5aa22b15e961",
+      "answer": {
+        "action": "request_documents",
+        "explanation": "Подтверждение документов отсутствует.",
+        "source_ids": [
+          "erp-869be496-10cb-4bd7-a5a5-d5de044601db",
+          "comment-a68dde58-5000-4a57-b0c7-816fa4f906d1"
+        ],
+        "payment_claim_id": null
+      }
+    },
+    {
+      "request_uuid": "37c3fb2d-5e39-4733-b2d7-9c38ce943acf",
+      "answer": {
+        "action": "verify_payment",
+        "explanation": "Оплата заявлена как полная, требуется сверка поступлений с долгом.",
+        "source_ids": [
+          "erp-5fec598e-c996-435d-91aa-c994b1d55349",
+          "comment-f4ecfff5-0421-4378-afd2-aed563738e93"
+        ],
+        "payment_claim_id": "comment-f4ecfff5-0421-4378-afd2-aed563738e93"
+      }
+    },
+    {
+      "request_uuid": "106824e9-6eb6-4686-b3cd-eca1853a8f42",
+      "answer": {
+        "action": "contact_client",
+        "explanation": "Собственные средства не покрыты, требуется уточнить остаток оплаты.",
+        "source_ids": [
+          "erp-f9e5874a-94cc-48da-bc0a-a51f2cf5fbba",
+          "comment-d736d5dd-5eea-4c33-ae29-ad9f854a46f2"
+        ],
+        "payment_claim_id": null
+      }
+    },
+    {
+      "request_uuid": "b9b5717c-6c75-4948-9e29-668dcb19b486",
+      "answer": {
+        "action": "contact_client",
+        "explanation": "Документы подтверждены, срок оплаты наступил, но деньги не поступили.",
+        "source_ids": [
+          "erp-859aae95-7b9f-4945-80f2-e19bf20fd135",
+          "comment-5d17c009-160e-45e1-9d99-bbcb6f8e4ea4"
+        ],
+        "payment_claim_id": null
+      }
+    }
+  ]
+}

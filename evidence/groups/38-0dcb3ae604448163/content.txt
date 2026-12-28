@@ -1,0 +1,67 @@
+{
+  "results": [
+    {
+      "request_uuid": "3e70d40c-4dbb-41c7-943b-d7e480dfe9b9",
+      "answer": {
+        "action": "request_documents",
+        "explanation": "Собственные средства компании не покрыты, оформление документов еще продолжается.",
+        "source_ids": [
+          "erp-4f224eba-3843-4deb-a9f7-2d4f8e8ac7ed",
+          "comment-3b540862-7d9b-423c-9259-1807858d026d"
+        ],
+        "payment_claim_id": null
+      }
+    },
+    {
+      "request_uuid": "d04e5fd3-ca67-4267-871a-574824bb0f36",
+      "answer": {
+        "action": "contact_client",
+        "explanation": "Документы подтверждены и срок оплаты наступил, необходимо связаться с клиентом.",
+        "source_ids": [
+          "erp-95f1ae55-cc8e-48cb-827e-e3bd3df37133",
+          "document-ec0d772a-b6b2-4286-b648-0f276542805c",
+          "comment-d07639c1-0d05-40f6-9433-8a07c5a325f7"
+        ],
+        "payment_claim_id": null
+      }
+    },
+    {
+      "request_uuid": "4815a2d7-8bce-461e-bbcb-9e0cafb160ad",
+      "answer": {
+        "action": "contact_client",
+        "explanation": "Срок оплаты прошел, документы у клиента, но собственные средства компании не возвращены.",
+        "source_ids": [
+          "erp-918a2af7-72b1-43b8-81f1-d6ec8e7202c6",
+          "document-fcb1b3e9-913f-428d-94ce-25032fa886f1",
+          "comment-e03a4d29-a839-4df4-ade3-72a12ed6ab5e"
+        ],
+        "payment_claim_id": null
+      }
+    },
+    {
+      "request_uuid": "854159c7-2c30-492b-87fc-1e46edce1827",
+      "answer": {
+        "action": "request_documents",
+        "explanation": "Собственные средства не покрыты, необходимо подтверждение получения оригиналов документов клиентом.",
+        "source_ids": [
+          "erp-dc8a258f-8d4c-4fdd-925c-9944c89ac11d",
+          "comment-d0e83b78-6764-49f8-9b0f-3fec47e4e7f4"
+        ],
+        "payment_claim_id": null
+      }
+    },
+    {
+      "request_uuid": "6130b9b4-ce1c-4698-aa09-629e466582d5",
+      "answer": {
+        "action": "contact_client",
+        "explanation": "Документы получены клиентом и срок оплаты наступил, следует уточнить статус платежа.",
+        "source_ids": [
+          "erp-6d558592-6a53-4bce-afce-53845fcac575",
+          "document-e284203c-1af4-4697-b709-ef08d2451eae",
+          "comment-193c377e-ed93-484d-9059-e9f19ade10df"
+        ],
+        "payment_claim_id": null
+      }
+    }
+  ]
+}

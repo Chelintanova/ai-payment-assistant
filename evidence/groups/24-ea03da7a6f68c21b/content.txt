@@ -1,0 +1,64 @@
+{
+  "results": [
+    {
+      "request_uuid": "95c42d49-994d-45ed-90eb-8130d98cd273",
+      "answer": {
+        "action": "request_documents",
+        "explanation": "Документы по заявке еще находятся в процессе оформления.",
+        "source_ids": [
+          "erp-e715aed4-e21a-4dcd-ba88-c70070dcb11d",
+          "comment-df4662da-7551-45ec-ab5c-0fb1e9a59d7a"
+        ],
+        "payment_claim_id": null
+      }
+    },
+    {
+      "request_uuid": "b13822b9-3614-4350-864e-c543344c1845",
+      "answer": {
+        "action": "request_documents",
+        "explanation": "Необходимо получить полный комплект документов от перевозчика.",
+        "source_ids": [
+          "erp-15ddb411-2365-4696-aa51-74b586fbf7bc",
+          "comment-d4f725cd-d12f-4ded-863e-c7feff59b3f9"
+        ],
+        "payment_claim_id": null
+      }
+    },
+    {
+      "request_uuid": "4fe72815-c43a-472f-a0a9-064332c3fe4d",
+      "answer": {
+        "action": "request_documents",
+        "explanation": "Электронная накладная оформляется, документы не подтверждены.",
+        "source_ids": [
+          "erp-b4e78984-6314-4bbf-8921-c386080fbbaa",
+          "comment-1d3b0bbb-b438-46b9-95f5-f682f03e8542"
+        ],
+        "payment_claim_id": null
+      }
+    },
+    {
+      "request_uuid": "a4178485-81f4-44df-bca4-2f6e2019e5ee",
+      "answer": {
+        "action": "contact_client",
+        "explanation": "Срок оплаты наступил, собственные средства компании покрыты лишь частично.",
+        "source_ids": [
+          "erp-76815d53-613b-4d92-aaf3-0aa609e76d94",
+          "comment-df613667-fc1a-4975-b085-9092d1d12f11"
+        ],
+        "payment_claim_id": null
+      }
+    },
+    {
+      "request_uuid": "fdfa016a-51a9-4e8f-be46-d6c79206d2da",
+      "answer": {
+        "action": "contact_client",
+        "explanation": "Документы подтверждены, но оплата в срок не поступила.",
+        "source_ids": [
+          "erp-873e2a10-1b11-40d4-a403-1156bed074fa",
+          "comment-f9eede64-aa02-465c-89e4-4783a249c5f8"
+        ],
+        "payment_claim_id": null
+      }
+    }
+  ]
+}

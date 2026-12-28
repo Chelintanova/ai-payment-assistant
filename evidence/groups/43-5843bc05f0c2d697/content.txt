@@ -1,0 +1,63 @@
+{
+  "results": [
+    {
+      "request_uuid": "cdf639c9-70dd-4edb-b0b3-446da2ff5764",
+      "answer": {
+        "action": "verify_payment",
+        "explanation": "Оплата заявлена клиентом, требуется сверка поступлений.",
+        "source_ids": [
+          "erp-c1c7d01b-f53c-4b9a-b557-3cb28fe74c21",
+          "comment-4ab62242-8eaf-44ae-86e5-b9b5e5aaeac5"
+        ],
+        "payment_claim_id": "comment-4ab62242-8eaf-44ae-86e5-b9b5e5aaeac5"
+      }
+    },
+    {
+      "request_uuid": "a95fdc5a-97b2-4476-a9de-b9a351df7591",
+      "answer": {
+        "action": "verify_payment",
+        "explanation": "Платеж заявлен как полный, необходимо подтверждение данных банка.",
+        "source_ids": [
+          "erp-439db04e-1e7e-4887-a143-9d3ab772a6a1",
+          "comment-4f5b9c58-c16b-42d6-837d-004b4a387ac2"
+        ],
+        "payment_claim_id": "comment-4f5b9c58-c16b-42d6-837d-004b4a387ac2"
+      }
+    },
+    {
+      "request_uuid": "c1fe6d96-2d80-464d-951a-40e886aad7b0",
+      "answer": {
+        "action": "contact_client",
+        "explanation": "Срок оплаты наступил, необходимо связаться с клиентом.",
+        "source_ids": [
+          "erp-25c89273-1718-44e6-a603-e526c6765df3"
+        ],
+        "payment_claim_id": null
+      }
+    },
+    {
+      "request_uuid": "39ee17ec-57ba-478e-910a-436d4849960b",
+      "answer": {
+        "action": "request_documents",
+        "explanation": "Документы не подтверждены, требуется их получение.",
+        "source_ids": [
+          "erp-854ed4e4-c923-4353-a27d-8fbc4543e59c",
+          "comment-8571b9e7-7411-4aa0-9568-ccf80739288b"
+        ],
+        "payment_claim_id": null
+      }
+    },
+    {
+      "request_uuid": "7e5c261e-94c7-4c94-aed9-b3e481eed198",
+      "answer": {
+        "action": "verify_payment",
+        "explanation": "Оплата заявлена клиентом, нужно проверить поступление средств.",
+        "source_ids": [
+          "erp-74711ceb-d9cf-4481-8a6f-b26597635f57",
+          "comment-e3e66d4b-b218-4be0-ac71-026800ef99c7"
+        ],
+        "payment_claim_id": "comment-e3e66d4b-b218-4be0-ac71-026800ef99c7"
+      }
+    }
+  ]
+}

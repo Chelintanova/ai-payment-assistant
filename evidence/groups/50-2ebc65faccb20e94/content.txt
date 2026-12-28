@@ -1,0 +1,62 @@
+{
+  "results": [
+    {
+      "request_uuid": "1d558b79-77ac-4874-9fa8-daf4600187fe",
+      "answer": {
+        "action": "verify_payment",
+        "explanation": "Оплата заявлена менеджером, но долг клиента сохраняется.",
+        "source_ids": [
+          "erp-7da32392-71c1-4420-8aaf-4d79056aea28",
+          "comment-25b660e1-0cca-49be-819e-bac4b09b94e7"
+        ],
+        "payment_claim_id": "comment-25b660e1-0cca-49be-819e-bac4b09b94e7"
+      }
+    },
+    {
+      "request_uuid": "858864b9-e980-4acb-8c3a-163e28067d3a",
+      "answer": {
+        "action": "contact_client",
+        "explanation": "Срок оплаты наступил при наличии задолженности.",
+        "source_ids": [
+          "erp-8999304f-ac16-44c7-9c2b-b3156cfd7308"
+        ],
+        "payment_claim_id": null
+      }
+    },
+    {
+      "request_uuid": "f0779ce8-1a00-47af-8412-4cff9bb3ff18",
+      "answer": {
+        "action": "contact_client",
+        "explanation": "Срок оплаты наступил при наличии задолженности.",
+        "source_ids": [
+          "erp-134b8ef2-43e9-4848-8e77-a74732d6ebb1"
+        ],
+        "payment_claim_id": null
+      }
+    },
+    {
+      "request_uuid": "5b513d27-5b66-420e-9281-71932ae688c0",
+      "answer": {
+        "action": "no_urgency",
+        "explanation": "Собственные средства покрыты, а долг клиента остаётся.",
+        "source_ids": [
+          "erp-827f1ea5-850f-4fb3-a441-eb0d3ce602cc",
+          "comment-98f02d10-597b-43b8-96b8-6e1f9ae00f1c"
+        ],
+        "payment_claim_id": null
+      }
+    },
+    {
+      "request_uuid": "d09d4380-8b75-4f48-9d6a-bd389ac40c67",
+      "answer": {
+        "action": "verify_payment",
+        "explanation": "Оплата заявлена клиентом, но долг в системе сохраняется.",
+        "source_ids": [
+          "erp-5dae84ed-f344-451f-a60c-9c1b8d1eda45",
+          "comment-c287f6c8-4fd9-4281-71932ae688c0"
+        ],
+        "payment_claim_id": "comment-c287f6c8-4fd9-4281-71932ae688c0"
+      }
+    }
+  ]
+}

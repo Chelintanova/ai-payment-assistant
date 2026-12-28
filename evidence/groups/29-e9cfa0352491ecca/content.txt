@@ -1,0 +1,64 @@
+{
+  "results": [
+    {
+      "request_uuid": "f603d1b2-4912-4010-898b-7fe4083c1efd",
+      "answer": {
+        "action": "contact_client",
+        "explanation": "Срок оплаты наступил, задолженность перед компанией не погашена.",
+        "source_ids": [
+          "erp-08b2081c-7f01-4669-b6cd-2c5052996728",
+          "comment-79a73116-3a62-459e-bbcb-cd4fba29df17"
+        ],
+        "payment_claim_id": null
+      }
+    },
+    {
+      "request_uuid": "2c808079-5fe6-471d-833a-71023c2a7ea2",
+      "answer": {
+        "action": "no_urgency",
+        "explanation": "Собственные средства покрыты, задолженность погашена несколькими переводами.",
+        "source_ids": [
+          "erp-d7b19a48-c336-414f-9492-1f06f9f49083",
+          "comment-80d0f709-5f3a-48d0-a1fb-9cb98c3fa7d9"
+        ],
+        "payment_claim_id": "comment-80d0f709-5f3a-48d0-a1fb-9cb98c3fa7d9"
+      }
+    },
+    {
+      "request_uuid": "ae9a75c9-bbd7-4c06-bdec-6c5155f44518",
+      "answer": {
+        "action": "request_documents",
+        "explanation": "Необходимо подтверждение документов для взыскания задолженности.",
+        "source_ids": [
+          "erp-09d336f2-b9e3-45bd-9916-bd1882f3fb4d",
+          "comment-bbadff6f-cc03-4c9d-aba2-858046ba9b72"
+        ],
+        "payment_claim_id": null
+      }
+    },
+    {
+      "request_uuid": "a9eef114-af9e-4775-a82b-d232ac17a854",
+      "answer": {
+        "action": "no_urgency",
+        "explanation": "Собственные средства покрыты, сверка поступлений подтвердила отсутствие долга.",
+        "source_ids": [
+          "erp-27bbab2f-7a52-48f0-999a-c69e8838b2a6",
+          "comment-579c3837-1393-49a4-990d-195860e7dcfa"
+        ],
+        "payment_claim_id": "comment-579c3837-1393-49a4-990d-195860e7dcfa"
+      }
+    },
+    {
+      "request_uuid": "102678d1-ac6e-42f4-8e3d-af87de32f426",
+      "answer": {
+        "action": "contact_client",
+        "explanation": "Срок оплаты наступил, по данным банка задолженность сохраняется.",
+        "source_ids": [
+          "erp-aa5f5e76-0125-48b7-9cfa-7eff50db2cca",
+          "comment-472222bf-4ffb-49c7-a802-3b8a8285999b"
+        ],
+        "payment_claim_id": null
+      }
+    }
+  ]
+}

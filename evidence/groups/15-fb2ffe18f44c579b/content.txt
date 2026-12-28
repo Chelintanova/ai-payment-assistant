@@ -1,0 +1,62 @@
+{
+  "results": [
+    {
+      "request_uuid": "85475c88-9497-4444-ab34-15a3b13d0ac9",
+      "answer": {
+        "action": "contact_client",
+        "explanation": "Срок оплаты наступил, собственные средства компании не покрыты.",
+        "source_ids": [
+          "erp-7fa8b31f-09d4-48bc-a6dd-84f91bf4fbe0",
+          "comment-8670dbeb-d61f-484f-bf68-29467b8282e3"
+        ],
+        "payment_claim_id": null
+      }
+    },
+    {
+      "request_uuid": "87fd293d-49f3-4854-a72d-49ce5df6dea6",
+      "answer": {
+        "action": "contact_client",
+        "explanation": "Наступил срок платежа, задолженность перед компанией сохраняется.",
+        "source_ids": [
+          "erp-61bebc3b-0e46-470e-a9f8-bd95ebfc3439"
+        ],
+        "payment_claim_id": null
+      }
+    },
+    {
+      "request_uuid": "31386348-9898-4e0b-8df9-d525a3880671",
+      "answer": {
+        "action": "contact_client",
+        "explanation": "Срок оплаты подошел, собственные средства не возвращены.",
+        "source_ids": [
+          "erp-66ebf9a3-2a74-40cd-8c93-a57e03317c00"
+        ],
+        "payment_claim_id": null
+      }
+    },
+    {
+      "request_uuid": "2b1de9ed-340c-49ba-a6c2-b80daa5b909d",
+      "answer": {
+        "action": "contact_client",
+        "explanation": "Срок оплаты наступил, часть собственных средств не возвращена.",
+        "source_ids": [
+          "erp-bfbf0c09-9f52-48a6-8e28-a001c8fa2a7d",
+          "comment-4bbf6c8a-f0eb-46fb-af30-705fb21cfe70"
+        ],
+        "payment_claim_id": null
+      }
+    },
+    {
+      "request_uuid": "1ad8732d-05c5-4c4a-811e-4539169dbf68",
+      "answer": {
+        "action": "no_urgency",
+        "explanation": "Задолженность перед компанией отсутствует.",
+        "source_ids": [
+          "erp-ccc62406-66f2-40cd-9a97-b45c2fe7baee",
+          "comment-05f3b4df-84b8-4ec3-a456-6a6ea3a24155"
+        ],
+        "payment_claim_id": "comment-05f3b4df-84b8-4ec3-a456-6a6ea3a24155"
+      }
+    }
+  ]
+}

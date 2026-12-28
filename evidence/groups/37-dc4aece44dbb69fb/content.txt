@@ -1,0 +1,68 @@
+{
+  "results": [
+    {
+      "request_uuid": "8202bc1e-1366-402b-bd26-e9f45398bcce",
+      "answer": {
+        "action": "contact_client",
+        "explanation": "Срок оплаты наступил, необходимо связаться с клиентом.",
+        "source_ids": [
+          "erp-dd2c117c-7259-4da0-a111-22e8365467f4",
+          "document-fe8fe064-52f6-4242-92b6-7f4437537539"
+        ],
+        "payment_claim_id": null
+      }
+    },
+    {
+      "request_uuid": "75805003-9b63-491a-8282-d97432ce0c44",
+      "answer": {
+        "action": "request_documents",
+        "explanation": "Документы не подтверждены, требуется запрос оригиналов.",
+        "source_ids": [
+          "erp-7426c7af-8a89-453d-819a-9e1d4ccdd467",
+          "document-ba42c01e-6b7e-4028-9b76-f0bc7e37839f",
+          "comment-81463a66-38ed-4882-a9a0-81cecc522dbf"
+        ],
+        "payment_claim_id": null
+      }
+    },
+    {
+      "request_uuid": "fc0db5d0-927f-4725-89df-57597c34d426",
+      "answer": {
+        "action": "contact_client",
+        "explanation": "Срок оплаты вышел, нужно связаться с клиентом.",
+        "source_ids": [
+          "erp-234a677e-c0ab-4f79-b88c-17b004039a03",
+          "document-7ee54fda-2446-4441-a345-d9d8d0d34961",
+          "comment-5a33e6ac-7e94-4162-b248-5426483a97ec"
+        ],
+        "payment_claim_id": null
+      }
+    },
+    {
+      "request_uuid": "40549fdc-1c93-42be-a7c5-d7268ed12d2f",
+      "answer": {
+        "action": "request_documents",
+        "explanation": "Необходимо получить подтвержденные документы.",
+        "source_ids": [
+          "erp-62d75e21-3c33-4c9e-9511-50ed489dd651",
+          "document-b643ecef-74ae-4de9-94f9-bdf5206af31b",
+          "comment-d3c4582e-88d8-43a0-9edb-aaae2edf8af4"
+        ],
+        "payment_claim_id": null
+      }
+    },
+    {
+      "request_uuid": "e04c1916-a57e-4c6e-bd40-b2312fa932a5",
+      "answer": {
+        "action": "request_documents",
+        "explanation": "Документы не подтверждены, необходимо их запросить.",
+        "source_ids": [
+          "erp-563d2764-a201-4fae-a417-1f6008f05db9",
+          "document-a64fae8d-d880-4cf5-9187-84e3c94b7ff8",
+          "comment-4ded5112-3ff8-4ada-a7cf-91430a8726d2"
+        ],
+        "payment_claim_id": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "results": [
+    {
+      "request_uuid": "4577bbd1-0423-4f8a-8421-5210d0303a2b",
+      "answer": {
+        "action": "verify_payment",
+        "explanation": "Заявлена полная оплата, но по данным банка долг сохраняется",
+        "source_ids": [
+          "erp-42b71d02-3ec3-4208-8305-2318c75e128e",
+          "comment-dedc074d-8b10-4786-bc46-ef8bdea60b92"
+        ],
+        "payment_claim_id": "comment-dedc074d-8b10-4786-bc46-ef8bdea60b92"
+      }
+    },
+    {
+      "request_uuid": "c0f4f132-6dfd-4cca-bca2-f1b91a65d891",
+      "answer": {
+        "action": "contact_client",
+        "explanation": "Срок оплаты наступил, задолженность погашена не полностью",
+        "source_ids": [
+          "erp-0314bda1-667f-4ecd-96b5-371cb415f31c",
+          "comment-74e922f0-425b-45ae-ba99-d111e98a2be4"
+        ],
+        "payment_claim_id": null
+      }
+    },
+    {
+      "request_uuid": "9bd9dd7b-17e8-464b-bf7e-f29fe7b76b36",
+      "answer": {
+        "action": "contact_client",
+        "explanation": "Срок оплаты прошел, долг остается открытым",
+        "source_ids": [
+          "erp-f8f71d07-f847-4db7-815d-ddeac1e0f819",
+          "comment-1f8f372f-2b13-4539-acce-7db749442136"
+        ],
+        "payment_claim_id": null
+      }
+    },
+    {
+      "request_uuid": "c0c8df47-eec9-46a3-9059-5adc5acc3d40",
+      "answer": {
+        "action": "request_documents",
+        "explanation": "Необходимо запросить документы для подтверждения",
+        "source_ids": [
+          "erp-fcba4ef7-cb27-4c82-b723-5201baebeac1",
+          "comment-3187f0dd-987c-4edd-9970-6fac0a23cba3"
+        ],
+        "payment_claim_id": null
+      }
+    },
+    {
+      "request_uuid": "877f6286-8ade-4158-940a-e71c3240ca1b",
+      "answer": {
+        "action": "contact_client",
+        "explanation": "Срок оплаты наступил, зафиксировано частичное поступление средств",
+        "source_ids": [
+          "erp-bd1ee532-1a71-4267-a2f9-4ed39668b4ea",
+          "comment-722a683d-d541-4b71-8663-344e67e76552"
+        ],
+        "payment_claim_id": null
+      }
+    }
+  ]
+}

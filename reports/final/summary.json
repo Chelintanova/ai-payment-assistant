@@ -1,0 +1,22 @@
+{
+  "total": 300,
+  "structured_valid": 282,
+  "groq_v2_actual": 20,
+  "historical_preview_actual": 240,
+  "groq_recheck22_actual": 22,
+  "unattempted": 0,
+  "manual_review": 18,
+  "origins": {
+    "accepted_structured": 42,
+    "accepted": 240,
+    "data_blocked": 18
+  },
+  "actions": {
+    "request_documents": 84,
+    "no_urgency": 54,
+    "contact_client": 108,
+    "verify_payment": 36,
+    "review": 18
+  },
+  "selection": "Отчёт объединяет исторические эксперименты Gemini и Groq и два запуска повторной проверки 22 заявок офлайн; это не единый live-прогон и не фактический fallback."
+}

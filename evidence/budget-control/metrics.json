@@ -1,0 +1,113 @@
+{
+  "run_id": "2915fe55-6c4b-4933-a1e0-3c1ea645d93a",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "network_by_provider": {
+    "groq": {
+      "count": 1,
+      "total_ms": 1186.2554999970598,
+      "mean_ms": 1186.2554999970598,
+      "p50_ms": null,
+      "p95_ms": null
+    }
+  },
+  "by_provider": {
+    "groq": {
+      "count": 162,
+      "total_ms": 1195.5054999343702,
+      "mean_ms": 7.379663579841791,
+      "p50_ms": 0.007499998901039362,
+      "p95_ms": 0.020799998310394585
+    },
+    "rules": {
+      "count": 138,
+      "total_ms": 12.095899997802917,
+      "mean_ms": 0.08765144925944143,
+      "p50_ms": 0.0681000019540079,
+      "p95_ms": 0.2277000021422282
+    }
+  },
+  "application_latency": {
+    "count": 300,
+    "total_ms": 1212.383099948056,
+    "mean_ms": 4.041276999826853,
+    "p50_ms": 0.046200002543628216,
+    "p95_ms": 0.1655000014579855
+  },
+  "application_outcomes": {
+    "structured_valid": 1,
+    "rules": 138,
+    "outside_selection": 143,
+    "data_blocked": 18
+  },
+  "application_latency_by_final_provider": {
+    "groq": {
+      "count": 1,
+      "total_ms": 1194.1137999965576,
+      "mean_ms": 1194.1137999965576,
+      "p50_ms": null,
+      "p95_ms": null
+    },
+    "rules": {
+      "count": 138,
+      "total_ms": 12.095899997802917,
+      "mean_ms": 0.08765144925944143,
+      "p50_ms": 0.0681000019540079,
+      "p95_ms": 0.2277000021422282
+    },
+    "input": {
+      "count": 161,
+      "total_ms": 6.17339995369548,
+      "mean_ms": 0.03834409909127627,
+      "p50_ms": 0.030199997127056122,
+      "p95_ms": 0.08450000314041972
+    }
+  },
+  "sources": {
+    "live": 1,
+    "rules": 138,
+    "input": 161
+  },
+  "events": {
+    "http_attempt": 1,
+    "http_200": 1,
+    "manual_review": 161
+  },
+  "outcomes": {
+    "structured_valid": {
+      "count": 1,
+      "total_ms": 1193.873700001859,
+      "mean_ms": 1193.873700001859,
+      "p50_ms": null,
+      "p95_ms": null
+    },
+    "rules": {
+      "count": 138,
+      "total_ms": 12.095899997802917,
+      "mean_ms": 0.08765144925944143,
+      "p50_ms": 0.0681000019540079,
+      "p95_ms": 0.2277000021422282
+    },
+    "outside_selection": {
+      "count": 143,
+      "total_ms": 1.4506999505101703,
+      "mean_ms": 0.010144754898672519,
+      "p50_ms": 0.007499998901039362,
+      "p95_ms": 0.020799998310394585
+    },
+    "data_blocked": {
+      "count": 18,
+      "total_ms": 0.1810999820008874,
+      "mean_ms": 0.01006111011116041,
+      "p50_ms": 0.010899995686486363,
+      "p95_ms": null
+    }
+  },
+  "overall": {
+    "count": 300,
+    "total_ms": 1207.601399932173,
+    "mean_ms": 4.02533799977391,
+    "p50_ms": 0.017700003809295595,
+    "p95_ms": 0.1655000014579855
+  }
+}

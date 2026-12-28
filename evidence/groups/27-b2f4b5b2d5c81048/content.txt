@@ -1,0 +1,64 @@
+{
+  "results": [
+    {
+      "request_uuid": "d39dacd8-14ac-446d-95f0-525eba841483",
+      "answer": {
+        "action": "contact_client",
+        "explanation": "Срок оплаты наступил, задолженность не погашена.",
+        "source_ids": [
+          "erp-d5dd64f2-1101-4f0f-a322-ce9c2b56327b",
+          "comment-b05688d0-1def-4d08-b111-a8f340da5166"
+        ],
+        "payment_claim_id": null
+      }
+    },
+    {
+      "request_uuid": "c52ea3e5-0abb-4290-a3ef-0bd89ee8cd54",
+      "answer": {
+        "action": "verify_payment",
+        "explanation": "Поступило заявление о полной оплате при наличии долга.",
+        "source_ids": [
+          "erp-3c47bce7-1b2d-421b-ac30-7fd39a17650c",
+          "comment-1cd73bae-4195-4009-be83-96a8b82322ad"
+        ],
+        "payment_claim_id": "comment-1cd73bae-4195-4009-be83-96a8b82322ad"
+      }
+    },
+    {
+      "request_uuid": "a90e541f-e036-4b92-b733-46b5d3324c7f",
+      "answer": {
+        "action": "contact_client",
+        "explanation": "Срок оплаты наступил, имеются непокрытые собственные средства.",
+        "source_ids": [
+          "erp-0f9cf4bc-4976-4b13-846e-aa05dbe4b01a",
+          "comment-97f4a0a9-d162-4b83-96ef-3720fc21fbb9"
+        ],
+        "payment_claim_id": null
+      }
+    },
+    {
+      "request_uuid": "1ccf1787-0f1d-4823-b461-d2a446fdad6b",
+      "answer": {
+        "action": "contact_client",
+        "explanation": "Срок оплаты прошёл, долг клиента не погашен.",
+        "source_ids": [
+          "erp-dd7120c4-c7a2-4b6d-97d6-8d0d9aa11f29",
+          "comment-27698afb-82fc-4033-afb9-4bc572904c39"
+        ],
+        "payment_claim_id": null
+      }
+    },
+    {
+      "request_uuid": "b329ff76-7e03-47ed-8edc-ab4922ca2f63",
+      "answer": {
+        "action": "request_documents",
+        "explanation": "Документы не подтверждены, необходимо запросить оригиналы.",
+        "source_ids": [
+          "erp-a2e21a5a-dd6e-470b-9d20-f7cc803cb3ec",
+          "comment-bdaab055-e31a-43e0-9cfa-2d23504dcb45"
+        ],
+        "payment_claim_id": null
+      }
+    }
+  ]
+}

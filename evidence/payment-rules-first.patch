@@ -1,0 +1,456 @@
+diff --git a/app/__main__.py b/app/__main__.py
+--- a/app/__main__.py
++++ b/app/__main__.py
+@@ -42,6 +42,11 @@
+     parser.add_argument("--backup-gemini", type=Path, metavar="JOURNAL")
+     parser.add_argument("--max-calls", type=int, default=1)
+     parser.add_argument("--only-uuid-file", type=Path)
++    parser.add_argument(
++        "--rules-first",
++        action="store_true",
++        help="Решать однозначные случаи без разбора комментариев",
++    )
+     args = parser.parse_args()
+     if args.provider and (args.model or args.base_url or not args.live):
+         parser.error("Профиль задаёт модель и URL только для --live")
+@@ -121,7 +126,14 @@
+             if args.metrics or args.log_json:
+                 monitor = Monitor(profile.name, profile.model, args.log_json)
+             result = report(
+-                data, journal, primary, monitor, backup, secondary, selected
++                data,
++                journal,
++                primary,
++                monitor,
++                backup,
++                secondary,
++                selected,
++                rules_first=args.rules_first,
+             )
+     elif args.live:
+         if not args.model or not args.base_url:
+@@ -150,7 +162,11 @@
+             if args.metrics or args.log_json:
+                 monitor = Monitor(url.host, args.model, args.log_json)
+             result = report(
+-                data, Journal(args.journal, header), client, monitor
++                data,
++                Journal(args.journal, header),
++                client,
++                monitor,
++                rules_first=args.rules_first,
+             )
+     else:
+         config = (
+@@ -163,7 +179,13 @@
+                 journal.header["model"],
+                 args.log_json,
+             )
+-        result = report(data, journal, monitor=monitor, selected=selected)
++        result = report(
++            data,
++            journal,
++            monitor=monitor,
++            selected=selected,
++            rules_first=args.rules_first,
++        )
+     args.output.write_text(
+         json.dumps(result, ensure_ascii=False, indent=2) + "\n",
+         encoding="utf-8",
+diff --git a/app/observe.py b/app/observe.py
+--- a/app/observe.py
++++ b/app/observe.py
+@@ -58,15 +58,20 @@
+         events: list[str],
+         http_ms: float | None = None,
+     ) -> None:
++        context = (
++            dict(self.context, provider="rules", model="none")
++            if source == "rules"
++            else self.context
++        )
+         if http_ms is not None:
+             self.network[self.context["provider"]].append(http_ms)
+-        self.providers[self.context["provider"]].append(ms)
++        self.providers[context["provider"]].append(ms)
+         self.times[outcome].append(ms)
+         self.sources[source] += 1
+         self.events.update(events)
+         if self.logs:
+             line = dict(
+-                self.context,
++                context,
+                 request_uuid=uid,
+                 source=source,
+                 outcome=outcome,
+diff --git a/app/report.py b/app/report.py
+--- a/app/report.py
++++ b/app/report.py
+@@ -206,6 +206,8 @@
+     backup: Journal | None = None,
+     backup_client: httpx.Client | None = None,
+     selected: frozenset[str] | None = None,
++    *,
++    rules_first: bool = False,
+ ) -> dict[str, Any]:
+     facts, unlinked = analyze(data)
+     if backup:
+@@ -228,14 +230,22 @@
+         reason = "Проверьте актуальность и достоверность источников."
+         if "unknown_nominal" in warnings:
+             reason = "Неизвестна сумма заявки. Уточните её в учётной системе."
+-        if (
++        # These priorities cannot change with a payment claim.
++        deterministic = rules_first and f.action() in (
++            Action.NO_URGENCY,
++            Action.REQUEST_DOCUMENTS,
++        )
++        if deterministic:
++            action = f.action()
++            reason = explain(f, None)
++        elif (
+             not warnings
+             and selected is not None
+             and str(f.request.request_uuid) not in selected
+         ):
+             warnings.append("outside_selection")
+             reason = "Заявка не входит в выбранный набор для вызова модели."
+-        if not warnings:
++        elif not warnings:
+             try:
+                 try:
+                     answer = journal.answer(f, client)
+@@ -291,7 +301,20 @@
+                 ids = list(dict.fromkeys([*ids, *answer.source_ids]))
+                 if answer.payment_claim_id and f.client_debt_minor:
+                     warnings.append("payment_conflict")
+-        if monitor:
++        routed = not (
++            deterministic or f.warnings or "outside_selection" in warnings
++        )
++        if monitor and deterministic:
++            elapsed = (perf_counter() - row_start) * 1000
++            monitor.record(
++                str(f.request.request_uuid),
++                "rules",
++                "rules",
++                elapsed,
++                [],
++            )
++            monitor.record_application("rules", "rules", elapsed)
++        elif monitor:
+             if named:
+                 monitor.context.update(
+                     provider=active.header["provider"],
+@@ -344,30 +367,41 @@
+                 "warnings": warnings,
+                 **(
+                     dict(
+-                        provider=active.header["provider"]
+-                        if not f.warnings
+-                        and "outside_selection" not in warnings
+-                        else None,
+-                        model=active.header["model"]
+-                        if not f.warnings
+-                        and "outside_selection" not in warnings
+-                        else None,
++                        provider=active.header["provider"] if routed else None,
++                        model=active.header["model"] if routed else None,
+                         prompt_version=active.header["prompt_version"]
+-                        if not f.warnings
+-                        and "outside_selection" not in warnings
++                        if routed
+                         else None,
+                         fallback=active is not journal,
+                         primary_status=journal.failure
+                         if active is not journal
+                         else None,
+                         payment_claim_id=claim,
+-                        structured_valid=action != Action.REVIEW,
++                        structured_valid=routed and action != Action.REVIEW,
+                         explanation_source="python",
+                         llm_wording_validated=False,
+                     )
+-                    if named
++                    if named or deterministic
+                     else {}
+                 ),
++                **(
++                    dict(
++                        decision_source=(
++                            "rules"
++                            if deterministic
++                            else "manual_review"
++                            if action == Action.REVIEW
++                            else "demo"
++                            if journal.header["mode"] == "demo"
++                            else "llm"
++                        ),
++                        comments_uninterpreted=bool(f.comments)
++                        and (deterministic or action == Action.REVIEW),
++                    )
++                    if rules_first
++                    else {}
++                ),
++                **({"llm_called": False} if deterministic else {}),
+             }
+         )
+     return {
+@@ -376,6 +410,7 @@
+         "model": journal.header["model"],
+         **({"backup_model": backup.header["model"]} if backup else {}),
+         "mode": journal.header["mode"],
++        **({"rules_first": True} if rules_first else {}),
+         **(
+             {
+                 "selection_sha256": sha256(
+diff --git a/tests/test_rules_first.py b/tests/test_rules_first.py
+new file mode 100644
+--- /dev/null
++++ b/tests/test_rules_first.py
+@@ -0,0 +1,214 @@
++import json
++import subprocess
++import sys
++from collections import Counter
++from pathlib import Path
++from typing import Any
++
++import httpx
++import pytest
++
++from app.__main__ import main
++from app.input_data import load_input
++from app.model import demo
++from app.rules import Action, analyze
++
++ROOT = Path(__file__).resolve().parents[1]
++SRC = ROOT / "Заявки.json"
++FACTS, UNLINKED = analyze(load_input(SRC))
++
++
++def test_cli_repeat_and_strict(tmp_path: Path) -> None:
++    out = tmp_path / "report"
++    log = tmp_path / "journal"
++
++    def run(*flags: str) -> dict[str, Any]:
++        subprocess.run(
++            [
++                sys.executable,
++                "-m",
++                "app",
++                str(SRC),
++                *flags,
++                "--journal",
++                str(log),
++                "-o",
++                str(out),
++            ],
++            cwd=ROOT,
++            check=True,
++        )
++        return dict(json.loads(out.read_bytes()))
++
++    fast = run("--demo", "--rules-first")
++    original = out.read_bytes(), log.read_bytes()
++    assert fast["rules_first"]
++    assert len(original[1].splitlines()) == 145
++    assert fast["unlinked_comment_ids"] == [c.comment_id for c in UNLINKED]
++    assert len(UNLINKED) == 15
++    for mode in ("--demo", "--replay"):
++        run(mode, "--rules-first")
++        assert original == (out.read_bytes(), log.read_bytes())
++    strict = run("--demo")
++    assert "rules_first" not in strict
++    assert len(log.read_bytes().splitlines()) == 283
++    assert run("--replay", "--rules-first") == fast
++    assert run("--replay") == strict
++    counts: Counter[str] = Counter()
++    for f, row, old in zip(
++        FACTS, fast["requests"], strict["requests"], strict=True
++    ):
++        for k in (
++            "request_uuid",
++            "request_number",
++            "client_debt_minor",
++            "uncovered_minor",
++            "due",
++            "documents_confirmed",
++            "action",
++        ):
++            assert row[k] == old[k]
++        assert "decision_source" not in old
++        if row["decision_source"] == "rules":
++            assert row["source_ids"] == list(f.record_ids)
++            assert row["comments_uninterpreted"] is True
++            assert not row["structured_valid"] and not row["llm_called"]
++            assert row["payment_claim_id"] is row["provider"] is None
++            assert row["model"] is row["prompt_version"] is None
++            assert row["explanation_source"] == "python"
++            if row["action"] == "request_documents":
++                counts["documents"] += 1
++            elif row["client_debt_minor"] > 0:
++                counts["factor"] += 1
++                assert "долг клиента остаётся" in row["explanation"]
++            else:
++                counts["paid"] += 1
++        else:
++            counts[row["decision_source"]] += 1
++    assert counts == dict(
++        paid=30, factor=24, documents=84, demo=144, manual_review=18
++    )
++
++
++@pytest.mark.parametrize("status", [200, 503, 429, 0])
++def test_live_limits_and_replay(
++    tmp_path: Path, monkeypatch: pytest.MonkeyPatch, status: int
++) -> None:
++    out = tmp_path / "out"
++    log = tmp_path / "log"
++    metrics = tmp_path / "metrics"
++    first = next(f for f in FACTS if f.action() == Action.CONTACT_CLIENT)
++    calls = []
++
++    def send(
++        self: httpx.Client, request: httpx.Request, **kw: object
++    ) -> httpx.Response:
++        body = json.loads(request.content)
++        uid = json.loads(body["messages"][1]["content"])["request_uuid"]
++        assert uid == str(first.request.request_uuid)
++        calls.append(uid)
++        assert len(calls) == 1
++        return httpx.Response(
++            status, json={"choices": [{"message": {"content": demo(first)}}]}
++        )
++
++    monkeypatch.setattr(httpx.Client, "send", send)
++    monkeypatch.setenv("GROQ_API_KEY", "offline-test")
++    source = SRC if status else ROOT / "Устаревшие данные.json"
++    args = [
++        "app",
++        str(source),
++        "--rules-first",
++        "--journal",
++        str(log),
++        "-o",
++        str(out),
++    ]
++    monkeypatch.setattr(
++        sys,
++        "argv",
++        args
++        + [
++            "--live",
++            "--provider",
++            "groq",
++            "--confirm-free",
++            "--metrics",
++            str(metrics),
++        ],
++    )
++    main()
++    before = out.read_bytes(), log.read_bytes()
++    rows = json.loads(before[0])["requests"]
++    stats = json.loads(metrics.read_bytes())
++    assert len(rows) == stats["application_latency"]["count"] == 300
++    assert (
++        len(calls)
++        == stats["events"].get("http_attempt", 0)
++        == int(bool(status))
++    )
++    if status:
++        assert stats["sources"]["rules"] == 138
++        assert stats["application_outcomes"]["rules"] == 138
++        assert stats["network_by_provider"]["groq"]["count"] == 1
++        assert sum(r["structured_valid"] for r in rows) == int(status == 200)
++        assert sum(r["action"] == "review" for r in rows) == 162 - int(
++            status == 200
++        )
++        warning = "limit_skipped" if status == 200 else "provider_skipped"
++        assert sum(warning in r["warnings"] for r in rows) == 143
++    else:
++        assert all(
++            r["action"] == "review" and "stale_bank" in r["warnings"]
++            for r in rows
++        )
++        assert len(before[1].splitlines()) == 1
++    monkeypatch.setattr(sys, "argv", args + ["--replay"])
++    main()
++    assert before == (out.read_bytes(), log.read_bytes())
++
++
++def test_rules_only_selection_and_missing_response(
++    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
++) -> None:
++    monkeypatch.setattr(
++        httpx.Client, "send", lambda *a, **kw: pytest.fail("HTTP")
++    )
++    monkeypatch.setenv("GROQ_API_KEY", "offline-test")
++    chosen = tmp_path / "ids"
++    chosen.write_text(json.dumps([str(FACTS[0].request.request_uuid)]))
++    out, log = tmp_path / "out", tmp_path / "log"
++    args = [
++        "app",
++        str(SRC),
++        "--rules-first",
++        "--journal",
++        str(log),
++        "-o",
++        str(out),
++    ]
++    monkeypatch.setattr(
++        sys,
++        "argv",
++        args
++        + [
++            "--live",
++            "--provider",
++            "groq",
++            "--confirm-free",
++            "--only-uuid-file",
++            str(chosen),
++        ],
++    )
++    main()
++    assert len(log.read_bytes().splitlines()) == 1
++    rows = json.loads(out.read_bytes())["requests"]
++    assert sum("outside_selection" in r["warnings"] for r in rows) == 144
++    assert sum(r["decision_source"] == "rules" for r in rows) == 138
++    monkeypatch.setattr(sys, "argv", args + ["--replay"])
++    main()
++    rows = json.loads(out.read_bytes())["requests"]
++    assert (
++        sum("missing_or_invalid_answer" in r["warnings"] for r in rows) == 144
++    )
++    assert sum(r["action"] == "review" for r in rows) == 162
+diff --git a/DEFENSE.md b/DEFENSE.md
+--- a/DEFENSE.md
++++ b/DEFENSE.md
+@@ -52,3 +52,27 @@
+ Сохранён накопительный архив `evidence/preview-dec27-through-39.zip`
+ с метриками, исходными ответами, индексом UUID и обоими отчётами.
+ Дневной лимит эксперимента исчерпан; дальнейшие вызовы не выполнялись.
++
++### Опциональный режим `--rules-first`
++
++По умолчанию программа следует ТЗ и разбирает комментарии по всем
++282 заявкам с пригодными данными. Для сравнения без сети и ключей:
++
++```bash
++python -m app Заявки.json --demo --rules-first --journal rules.jsonl -o rules.json
++python -m app Заявки.json --replay --rules-first --journal rules.jsonl -o repeat.json
++```
++
++После проверки источников и привязки записей 18 заявок требуют ручной
++проверки. В 138 случаях комментарий не меняет приоритет действия:
++30 заявок оплачены, 24 покрыты факторингом при сохраняющемся долге,
++по 84 нужно запросить документы. Здесь `decision_source=rules`,
++`llm_called=false`, `structured_valid=false`. В `source_ids` только записи
++учётных систем. Комментарии при их наличии отмечены
++`comments_uninterpreted=true`: возможные заявления об оплате пропускаются.
++
++По остальным 144 заявкам нужны комментарии для выбора действия.
++Это потенциальные расхождения. В demo используются искусственные ответы,
++в replay — журнал, в live действуют обычные ограничения вызовов.
++`--only-uuid-file` ограничивает ветку модели. Без допустимого ответа нужна
++ручная проверка. При устаревшем банке все 300 заявок остаются на проверке.

@@ -7,3 +7,12 @@ __pycache__/
 .ruff_cache/
 .mypy_cache/
 .env
+
+/live.jsonl
+/live.json
+
+/run-output/
+
+/pilots/benchmark-generated.md
+/pilots/groq-oss120b-20/
+/pilots/local-qwen25-3b/

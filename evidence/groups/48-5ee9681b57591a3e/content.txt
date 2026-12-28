@@ -1,0 +1,62 @@
+{
+  "results": [
+    {
+      "request_uuid": "7b1a4186-37da-46b8-8fb4-a04c5827bbb5",
+      "answer": {
+        "action": "request_documents",
+        "explanation": "Собственные средства компании не покрыты, документы не подтверждены.",
+        "source_ids": [
+          "erp-a880d84f-a214-4600-ab29-243e3cb5f594",
+          "comment-28d1a3ef-7d76-4e9b-9996-3ae6f73949cf"
+        ],
+        "payment_claim_id": null
+      }
+    },
+    {
+      "request_uuid": "5ed7b6b1-548d-4349-bfc3-47d314e1c4b8",
+      "answer": {
+        "action": "contact_client",
+        "explanation": "Срок оплаты наступил, необходимо связаться с клиентом для оплаты долга.",
+        "source_ids": [
+          "erp-73ad39f9-781b-490e-81f4-8b4a2f3a2ebf"
+        ],
+        "payment_claim_id": null
+      }
+    },
+    {
+      "request_uuid": "268ce9a1-c462-4705-acaf-94f79598b6e3",
+      "answer": {
+        "action": "request_documents",
+        "explanation": "Документы не подтверждены, требуется получение комплекта от перевозчика.",
+        "source_ids": [
+          "erp-7b31ee96-740e-4f11-8be7-329ee8028939",
+          "comment-5c7d192d-c18a-42b8-8e6d-13f8ed4142ee"
+        ],
+        "payment_claim_id": null
+      }
+    },
+    {
+      "request_uuid": "9a8cd837-3696-4f14-b916-c43250fea9fc",
+      "answer": {
+        "action": "contact_client",
+        "explanation": "Собственные средства не покрыты, срок оплаты по заявке наступил.",
+        "source_ids": [
+          "erp-5d5eda52-5ac0-4dcf-8235-278015dd8dd0"
+        ],
+        "payment_claim_id": null
+      }
+    },
+    {
+      "request_uuid": "abdc0568-7bde-44ea-89a2-7c313e5d0234",
+      "answer": {
+        "action": "request_documents",
+        "explanation": "Оригиналы документов не получены, собственные средства не покрыты.",
+        "source_ids": [
+          "erp-37780f75-88d2-47a8-abd1-b0f2bed27d83",
+          "comment-c61d3a03-f5f1-4257-a227-ec96d2438226"
+        ],
+        "payment_claim_id": null
+      }
+    }
+  ]
+}

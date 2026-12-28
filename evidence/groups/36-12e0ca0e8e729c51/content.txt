@@ -1,0 +1,64 @@
+{
+  "results": [
+    {
+      "request_uuid": "883439ef-b7c1-4167-bcaf-d0d686e6a95d",
+      "answer": {
+        "action": "request_documents",
+        "explanation": "Документы по рейсу отсутствуют, необходимо их запросить.",
+        "source_ids": [
+          "erp-a896ee2d-3321-49fc-aef0-86410631ebc8",
+          "comment-b1ebd525-39f5-4d49-a0a1-2c06ef7e0aa2"
+        ],
+        "payment_claim_id": null
+      }
+    },
+    {
+      "request_uuid": "0fb5dc1b-eb5b-4e40-bb13-9be4812e048d",
+      "answer": {
+        "action": "request_documents",
+        "explanation": "Комплект документов не передан перевозчиком, требуется повторный запрос.",
+        "source_ids": [
+          "erp-e3ce2df4-d678-49d4-a3be-ddc8860982f3",
+          "comment-18edd9b3-8b41-406f-b6d9-19de5ca6ae52"
+        ],
+        "payment_claim_id": null
+      }
+    },
+    {
+      "request_uuid": "c7116e53-7fe0-4b1b-bac6-3f3451474c3c",
+      "answer": {
+        "action": "request_documents",
+        "explanation": "Клиент не подтвердил получение оригиналов документов.",
+        "source_ids": [
+          "erp-17a34cef-c6ba-4329-ae0e-94125a94ea19",
+          "comment-2e8bc32d-613e-438a-a8de-76f03a229e1e"
+        ],
+        "payment_claim_id": null
+      }
+    },
+    {
+      "request_uuid": "78f09782-26e2-4282-8d7d-5bd2c643a608",
+      "answer": {
+        "action": "contact_client",
+        "explanation": "Документы приняты и срок оплаты наступил, необходимо уточнить статус платежа.",
+        "source_ids": [
+          "erp-3ab7c624-92c8-4971-9aee-c67c4c0a8af3",
+          "comment-e59920a1-a18c-40c6-a642-3070b0ca1d82"
+        ],
+        "payment_claim_id": null
+      }
+    },
+    {
+      "request_uuid": "2a1fd9c7-f7b9-473e-959b-580ac05c7b7d",
+      "answer": {
+        "action": "request_documents",
+        "explanation": "Бумажные документы еще не получены клиентом, требуется подтверждение.",
+        "source_ids": [
+          "erp-0040fe86-e3f9-479d-b363-14ad418955ea",
+          "comment-2752830f-331c-4966-ba37-1269e7f57e5f"
+        ],
+        "payment_claim_id": null
+      }
+    }
+  ]
+}

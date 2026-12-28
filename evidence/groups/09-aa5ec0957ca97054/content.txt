@@ -1,0 +1,63 @@
+{
+  "results": [
+    {
+      "request_uuid": "998bd710-04fe-4910-a6fe-6845b542bb1d",
+      "answer": {
+        "action": "no_urgency",
+        "explanation": "Собственные средства компании полностью покрыты.",
+        "source_ids": [
+          "erp-ff698697-3f30-4222-bcbe-816ef7955441",
+          "comment-77e608d4-ea1d-4297-a29a-d62b11771a23"
+        ],
+        "payment_claim_id": "comment-77e608d4-ea1d-4297-a29a-d62b11771a23"
+      }
+    },
+    {
+      "request_uuid": "944b0a10-8609-4d77-8cb9-200dbabb6b24",
+      "answer": {
+        "action": "no_urgency",
+        "explanation": "Собственные средства компании полностью покрыты.",
+        "source_ids": [
+          "erp-964f705d-5046-4a5c-8515-763ef31281ac",
+          "comment-ffb1c4bd-31fa-4da5-8811-432e2156a588"
+        ],
+        "payment_claim_id": "comment-ffb1c4bd-31fa-4da5-8811-432e2156a588"
+      }
+    },
+    {
+      "request_uuid": "a94e442a-8eec-43ad-ba3d-33693d98d78b",
+      "answer": {
+        "action": "contact_client",
+        "explanation": "Срок оплаты наступил, собственные средства не покрыты.",
+        "source_ids": [
+          "erp-eb5e3f07-4c08-42d0-8eab-996b2ac4d90d",
+          "comment-aa2e5f66-fba5-4046-9b3d-4e9197e91970"
+        ],
+        "payment_claim_id": null
+      }
+    },
+    {
+      "request_uuid": "2c5bad4b-7d42-4296-87ca-99afe68087b4",
+      "answer": {
+        "action": "contact_client",
+        "explanation": "Документы получены клиентом, срок оплаты наступил.",
+        "source_ids": [
+          "erp-85ef0746-d7fd-447a-b601-03148def00b1",
+          "comment-2c0d6c65-9f76-45f6-b50e-735ac6b95bb1"
+        ],
+        "payment_claim_id": null
+      }
+    },
+    {
+      "request_uuid": "1c7e67b4-b476-4306-8640-430c66a6f1e6",
+      "answer": {
+        "action": "contact_client",
+        "explanation": "Срок оплаты наступил, собственные средства не покрыты.",
+        "source_ids": [
+          "erp-fd69c80f-9335-4b36-a32e-58e321a4c2af"
+        ],
+        "payment_claim_id": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "results": [
+    {
+      "request_uuid": "5f041a96-0e23-4c7f-b5e0-d520b2d23437",
+      "answer": {
+        "action": "request_documents",
+        "explanation": "Собственные средства не покрыты и документы не подтверждены.",
+        "source_ids": [
+          "erp-864f83f8-2eb8-4e3b-9b7a-9091a65326a6",
+          "document-eb59c8b5-d50b-43b4-acf7-5d688f83ba01"
+        ],
+        "payment_claim_id": null
+      }
+    },
+    {
+      "request_uuid": "037b9775-3e80-42cc-8cef-c19365cf24e7",
+      "answer": {
+        "action": "contact_client",
+        "explanation": "Документы подтверждены, срок оплаты наступил.",
+        "source_ids": [
+          "erp-9e6033c1-7f86-4a76-b6fd-39dba869c980",
+          "document-955bb290-6a6b-42c6-8030-d23a30745767"
+        ],
+        "payment_claim_id": null
+      }
+    },
+    {
+      "request_uuid": "9bbbe066-2549-4fd7-95ca-b07663c76f52",
+      "answer": {
+        "action": "no_urgency",
+        "explanation": "Собственные средства полностью покрыты, задолженность отсутствует.",
+        "source_ids": [
+          "erp-03fec31c-a123-4732-b933-ff6a29dfc62b",
+          "comment-d94e7925-8b26-4dce-bb0d-1523ffff9d64"
+        ],
+        "payment_claim_id": "comment-d94e7925-8b26-4dce-bb0d-1523ffff9d64"
+      }
+    },
+    {
+      "request_uuid": "729823c1-aeb9-46d2-8408-9d34f23527d8",
+      "answer": {
+        "action": "request_documents",
+        "explanation": "Собственные средства не покрыты, требуется подтверждение документов.",
+        "source_ids": [
+          "erp-f9d444f7-c126-45f3-8111-b37879197874",
+          "document-87ecb131-9e69-4092-bae8-fe27fe026fc1"
+        ],
+        "payment_claim_id": null
+      }
+    },
+    {
+      "request_uuid": "e3b473e5-8cdb-48b7-a05a-3d5a1dc8511a",
+      "answer": {
+        "action": "contact_client",
+        "explanation": "Собственные средства покрыты частично, необходимо связаться с клиентом по остатку долга.",
+        "source_ids": [
+          "erp-60ec0542-ace0-4f66-9804-2916c6970938",
+          "document-847e7f05-b34d-4bf0-84a9-1dc86771be99",
+          "comment-e58c06d9-5949-45e5-a386-0f1589719aa3"
+        ],
+        "payment_claim_id": null
+      }
+    }
+  ]
+}

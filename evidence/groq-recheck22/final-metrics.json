@@ -1,0 +1,91 @@
+{
+  "run_id": "a79d7f9c-cdc1-49fb-9234-2de13f0f8e46",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "network_by_provider": {
+    "groq": {
+      "count": 3,
+      "total_ms": 13571.882500000356,
+      "mean_ms": 4523.960833333452,
+      "p50_ms": 1757.99410000036,
+      "p95_ms": null
+    }
+  },
+  "by_provider": {
+    "groq": {
+      "count": 300,
+      "total_ms": 125320.49809997989,
+      "mean_ms": 417.7349936665996,
+      "p50_ms": 0.0027999994927085936,
+      "p95_ms": 0.08799999341135845
+    }
+  },
+  "application_latency": {
+    "count": 300,
+    "total_ms": 125320.94489999145,
+    "mean_ms": 417.7364829999715,
+    "p50_ms": 0.0039000005926936865,
+    "p95_ms": 0.0900999948498793
+  },
+  "application_outcomes": {
+    "outside_selection": 260,
+    "structured_valid": 22,
+    "data_blocked": 18
+  },
+  "application_latency_by_final_provider": {
+    "input": {
+      "count": 278,
+      "total_ms": 1.1625000042840838,
+      "mean_ms": 0.004181654691669367,
+      "p50_ms": 0.0039000005926936865,
+      "p95_ms": 0.005599998985417187
+    },
+    "groq": {
+      "count": 22,
+      "total_ms": 125319.78239998716,
+      "mean_ms": 5696.353745453962,
+      "p50_ms": 0.09479999425821006,
+      "p95_ms": 52818.276799996966
+    }
+  },
+  "sources": {
+    "input": 278,
+    "cache": 19,
+    "live": 3
+  },
+  "events": {
+    "manual_review": 278,
+    "http_attempt": 3,
+    "http_200": 3
+  },
+  "outcomes": {
+    "outside_selection": {
+      "count": 260,
+      "total_ms": 0.7804000051692128,
+      "mean_ms": 0.0030015384814200494,
+      "p50_ms": 0.0027999994927085936,
+      "p95_ms": 0.0041000021155923605
+    },
+    "structured_valid": {
+      "count": 22,
+      "total_ms": 125319.67209998402,
+      "mean_ms": 5696.348731817456,
+      "p50_ms": 0.09289999434258789,
+      "p95_ms": 52818.26580000052
+    },
+    "data_blocked": {
+      "count": 18,
+      "total_ms": 0.04559999069897458,
+      "mean_ms": 0.002533332816609699,
+      "p50_ms": 0.0022999956854619086,
+      "p95_ms": null
+    }
+  },
+  "overall": {
+    "count": 300,
+    "total_ms": 125320.49809997989,
+    "mean_ms": 417.7349936665996,
+    "p50_ms": 0.0027999994927085936,
+    "p95_ms": 0.08799999341135845
+  }
+}

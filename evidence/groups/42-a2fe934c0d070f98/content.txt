@@ -1,0 +1,63 @@
+{
+  "results": [
+    {
+      "request_uuid": "7d4b76e0-7f0c-4fe4-8b1f-11e58f12db36",
+      "answer": {
+        "action": "no_urgency",
+        "explanation": "Собственные средства покрыты, а долг клиента остается.",
+        "source_ids": [
+          "erp-edab78c6-aaa0-4292-a9f6-e39633e899ab",
+          "comment-df22f58d-f978-4380-8362-d860c415acac"
+        ],
+        "payment_claim_id": null
+      }
+    },
+    {
+      "request_uuid": "246ba625-f0ee-4c7e-b7bb-7d5323a5fa5a",
+      "answer": {
+        "action": "contact_client",
+        "explanation": "Срок оплаты наступил, необходимо связаться с клиентом.",
+        "source_ids": [
+          "erp-569cf295-b08d-48b1-aa3b-53b6f647a4c3",
+          "comment-923895a5-b777-4265-9425-7fdeb9e27031"
+        ],
+        "payment_claim_id": null
+      }
+    },
+    {
+      "request_uuid": "d23ee6d8-3eac-466e-b6a5-c205840129cc",
+      "answer": {
+        "action": "contact_client",
+        "explanation": "Срок оплаты наступил, необходимо связаться с клиентом.",
+        "source_ids": [
+          "erp-dc57af1d-939c-43d4-94c0-9df199caf3c0"
+        ],
+        "payment_claim_id": null
+      }
+    },
+    {
+      "request_uuid": "8bfe5b01-d407-4c1f-8dcc-19077ec3c039",
+      "answer": {
+        "action": "request_documents",
+        "explanation": "Документы не подтверждены, необходимо их запросить.",
+        "source_ids": [
+          "erp-e061e5c8-e5bb-48f4-b1f4-af76c2ce4fd7",
+          "comment-e09c9030-ff44-4683-9d61-d3b394d0780d"
+        ],
+        "payment_claim_id": null
+      }
+    },
+    {
+      "request_uuid": "57d436f5-e4fc-4091-8512-c18de8b7acf3",
+      "answer": {
+        "action": "no_urgency",
+        "explanation": "Собственные средства покрыты, а долг клиента остается.",
+        "source_ids": [
+          "erp-a244288a-f5eb-4f27-b9c4-ca241180c210",
+          "comment-0bb2151e-7bde-4941-a388-3a9b66db1568"
+        ],
+        "payment_claim_id": null
+      }
+    }
+  ]
+}

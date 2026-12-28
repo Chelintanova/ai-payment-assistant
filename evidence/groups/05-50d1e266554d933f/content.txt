@@ -1,0 +1,65 @@
+{
+  "results": [
+    {
+      "request_uuid": "635217bc-6513-4115-9dff-2bcbd889e7f4",
+      "answer": {
+        "action": "contact_client",
+        "explanation": "Срок оплаты наступил, требуется контакт с клиентом",
+        "source_ids": [
+          "erp-818798c5-aa48-4b1d-9a2f-825a578b1ac7",
+          "document-097efd03-9cc4-4c81-aa31-d094b9e61c83"
+        ],
+        "payment_claim_id": null
+      }
+    },
+    {
+      "request_uuid": "4ba80cd6-9fea-4f5d-93a1-a6465f7fcd38",
+      "answer": {
+        "action": "contact_client",
+        "explanation": "Срок оплаты наступил, требуется контакт с клиентом",
+        "source_ids": [
+          "erp-9b1525e8-d9b5-4c58-af42-52eb4c4ebe69",
+          "comment-8060ae25-4c7b-41b6-b6b4-b915880a2d1b"
+        ],
+        "payment_claim_id": null
+      }
+    },
+    {
+      "request_uuid": "e4d93c4f-f316-4bd8-b769-3c5bb14fb652",
+      "answer": {
+        "action": "no_urgency",
+        "explanation": "Собственные средства покрыты, а долг клиента остаётся",
+        "source_ids": [
+          "erp-524e68c8-d1b3-42a6-920e-ca23b0aae7f3",
+          "comment-716eb2d5-f787-46ba-862e-71497463b15c"
+        ],
+        "payment_claim_id": null
+      }
+    },
+    {
+      "request_uuid": "a0377a04-d67c-4569-afa3-bdd02eb796e0",
+      "answer": {
+        "action": "request_documents",
+        "explanation": "Документы не подтверждены, требуется запрос оригиналов",
+        "source_ids": [
+          "erp-0597255f-ef8a-4e63-8c10-3604f5a6fce5",
+          "document-f71e669f-77d8-42a8-aeb2-bebb0abaeb52",
+          "comment-504dd29e-fc14-48ab-8cd8-b95e9f5bea48"
+        ],
+        "payment_claim_id": null
+      }
+    },
+    {
+      "request_uuid": "72d4e19e-64e8-4717-8e23-8b83d56dbebb",
+      "answer": {
+        "action": "no_urgency",
+        "explanation": "Собственные средства покрыты, а долг клиента остаётся",
+        "source_ids": [
+          "erp-0a131f8c-b913-4376-be54-fac99b691623",
+          "comment-ab215c7f-25bf-44cc-825f-da067aaba2ee"
+        ],
+        "payment_claim_id": null
+      }
+    }
+  ]
+}
